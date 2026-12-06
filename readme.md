@@ -1,13 +1,13 @@
 <p align="center">
-  <img width="120" src="https://raw.githubusercontent.com/honoka-ishikawa-9/ongaku-risu/main/docs/ongaku-risu.png" alt="Ongaku-Risu">
+  <img width="120" src="https://raw.githubusercontent.com/honoka-ishikawa-9/orisu/main/docs/readme_images/orisu.png" alt="orisu">
 </p>
 
 
 <h1 align="center">Ongaku-Metadata</h1>
 
 <p align="center">
-  <a href="https://github.com/honoka-ishikawa-9/ongaku-risu/releases/latest">
-    <img src="https://img.shields.io/badge/Main_Project-Ongaku_Risu-blue?style=for-the-badge" alt="Main Project">
+  <a href="https://github.com/honoka-ishikawa-9/orisu/releases/latest">
+    <img src="https://img.shields.io/badge/Main_Project-Orisu-blue?style=for-the-badge" alt="Main Project">
   </a>
   <img src="https://img.shields.io/badge/Format-TOML-green?style=for-the-badge" alt="Format">
 </p>
