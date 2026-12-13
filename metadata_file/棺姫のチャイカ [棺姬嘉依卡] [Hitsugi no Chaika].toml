@@ -1,0 +1,108 @@
+# =============================================================================
+# No Comment
+# =============================================================================
+
+
+[99b79bb9c41bf5c8cdada6ebd9234644]
+catalognumber = "VTCL-35180"
+date = "2014-04-23"
+album = "DARAKENA / 野水いおり"
+tracks = [
+    [1, "DARAKENA", "野水いおり", 0],
+    [2, "カンパネッラ", "野水いおり", 0],
+    [3, "DARAKENA (without Iori)", "野水いおり", 0],
+    [4, "カンパネッラ (without Iori)", "野水いおり", 0],
+]
+links = ["https://musicbrainz.org/release/684404fc-e082-4453-9d95-429e241bd95e", "https://vgmdb.net/album/44447"]
+
+[61341c3b9d743aee7ca2de67fc8e15ef]
+catalognumber = "VTCL-35182"
+date = "2014-04-23"
+album = "快楽原理 / coffin princess"
+tracks = [
+    [1, "快楽原理", "coffin princess", 0],
+    [2, "快楽原理", "安済知佳 from coffin princess", 0],
+    [3, "快楽原理", "藏合紗恵子 from coffin princess", 0],
+    [4, "快楽原理", "牧野由依 from coffin princess", 0],
+    [5, "快楽原理 (カラオケ)", "coffin princess", 0],
+]
+links = ["https://musicbrainz.org/release/636bb513-fe0b-417d-91ba-f6a98163d008", "https://vgmdb.net/album/44449"]
+
+[aae8b97f42e3ff18963d68b757ae0adf]
+catalognumber = "VTCL-60373"
+date = "2014-06-04"
+album = "TVアニメーション「棺姫のチャイカ」オリジナルサウンドトラック"
+tracks = [
+    [1, "帝国", "長岡成貢", 0],
+    [2, "DARAKENA (TV-size)", "野水いおり", 0],
+    [3, "市場", "長岡成貢", 0],
+    [4, "行動", "長岡成貢", 0],
+    [5, "遭遇", "長岡成貢", 0],
+    [6, "騒動", "長岡成貢", 0],
+    [7, "紫眼", "長岡成貢", 0],
+    [8, "鼻唄", "長岡成貢", 0],
+    [9, "出発", "長岡成貢", 0],
+    [10, "予感", "長岡成貢", 0],
+    [11, "刺客", "長岡成貢", 0],
+    [12, "詠唱", "長岡成貢", 0],
+    [13, "暗澹", "長岡成貢", 0],
+    [14, "策略", "長岡成貢", 0],
+    [15, "遂行", "長岡成貢", 0],
+    [16, "運命", "長岡成貢", 0],
+    [17, "葛藤", "長岡成貢", 0],
+    [18, "変化", "長岡成貢", 0],
+    [19, "安堵", "長岡成貢", 0],
+    [20, "敵襲", "長岡成貢", 0],
+    [21, "戦闘", "長岡成貢", 0],
+    [22, "恐怖", "長岡成貢", 0],
+    [23, "要塞", "長岡成貢", 0],
+    [24, "突入", "長岡成貢", 0],
+    [25, "攻撃", "長岡成貢", 0],
+    [26, "魔戦", "長岡成貢", 0],
+    [27, "逼迫", "長岡成貢", 0],
+    [28, "絶望", "長岡成貢", 0],
+    [29, "疑心", "長岡成貢", 0],
+    [30, "快楽原理 (TV-size)", "coffin princess", 0],
+    [31, "決意", "長岡成貢", 0],
+    [32, "明日", "長岡成貢", 0],
+]
+links = ["https://musicbrainz.org/release/a9abadd4-5825-4215-9c90-76e6c05fe470", "https://vgmdb.net/album/45012"]
+
+[8fb69a4f7119b0e416b2dbc184ccc004]
+catalognumber = "KAXA-7083CD"
+date = "2014-08-29"
+album = "棺姫のチャイカ ドラマCD"
+tracks = [
+    [1, "オープニング", "[dialogue]", 0],
+    [2, "その①「昔の日々」", "[dialogue]", 0],
+    [3, "その②「温泉胸談義」", "[dialogue]", 0],
+    [4, "その③「チャイカ語り」", "[dialogue]", 0],
+    [5, "エンディング", "[dialogue]", 0],
+    [6, "オマケ", "[dialogue]", 0],
+]
+links = ["https://musicbrainz.org/release/fce060dd-8f73-4401-8670-eeb804ed0bcf", "https://vgmdb.net/album/47615"]
+
+[d9cd3b5a2a7dfab5e902a226c13309a0]
+catalognumber = "VTCL-35193"
+date = "2014-10-29"
+album = "ワタシハオマエノナカニイル / coffin princess"
+tracks = [
+    [1, "ワタシハオマエノナカニイル", "coffin princess", 0],
+    [2, "ワタシハオマエノナカニイル", "安済知佳 from coffin princess", 0],
+    [3, "ワタシハオマエノナカニイル", "藏合紗恵子 from coffin princess", 0],
+    [4, "ワタシハオマエノナカニイル", "野水伊織 from coffin princess", 0],
+    [5, "ワタシハオマエノナカニイル (カラオケ)", "coffin princess", 0],
+]
+links = ["https://musicbrainz.org/release/d9ee56e1-218c-4eda-987b-3e2a021c7d96", "https://vgmdb.net/album/47684"]
+
+[6cef15b0afdd779d8c627ab4172d9681]
+catalognumber = "VTCL-35192"
+date = "2014-10-29"
+album = "漆黒を塗りつぶせ / 野水いおり"
+tracks = [
+    [1, "漆黒を塗りつぶせ", "野水いおり", 0],
+    [2, "トリックスター", "野水いおり", 0],
+    [3, "漆黒を塗りつぶせ (without Iori)", "野水いおり", 0],
+    [4, "トリックスター (without Iori)", "野水いおり", 0],
+]
+links = ["https://musicbrainz.org/release/83b18e05-6305-43f0-b781-ff80da6d1fac", "https://vgmdb.net/album/47688"]

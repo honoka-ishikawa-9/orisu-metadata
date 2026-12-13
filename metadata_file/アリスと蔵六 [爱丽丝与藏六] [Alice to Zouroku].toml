@@ -1,0 +1,127 @@
+# =============================================================================
+# No Comment
+# =============================================================================
+
+
+[714f8522240d2ddedfd3d2da94e9edc1]
+catalognumber = "LACM-14610"
+date = "2017-05-24"
+album = "Chant / toi toy toi"
+tracks = [
+    [1, "Chant", "toi toy toi (kotringo edition)", 0],
+    [2, "あいのかたち", "toi toy toi (Babi edition)", 0],
+    [3, "Chant (instrumental)", "toi toy toi (kotringo edition)", 0],
+    [4, "あいのかたち (instrumental)", "toi toy toi (Babi edition)", 0],
+]
+links = ["https://musicbrainz.org/release/49494a0d-cc68-44ab-a9d3-ee327ab0c5ea", "https://vgmdb.net/album/66312"]
+
+[1b6260b98ab4da1354dddd2c0855fdf8]
+catalognumber = "LACM-14609"
+date = "2017-05-24"
+album = "ワンダードライブ / ORESAMA"
+tracks = [
+    [1, "ワンダードライブ", "ORESAMA", 0],
+    [2, "「ねぇ、神様?」", "ORESAMA", 0],
+    [3, "SWEET ROOM", "ORESAMA", 0],
+    [4, "ワンダードライブ -Instrumental-", "ORESAMA", 0],
+    [5, "「ねぇ、神様?」 -Instrumental-", "ORESAMA", 0],
+    [6, "SWEET ROOM -Instrumental-", "ORESAMA", 0],
+]
+links = ["https://musicbrainz.org/release/54b72382-055a-4303-87b9-d965bfac3d1f", "https://vgmdb.net/album/66314"]
+
+[d32276c8e3b335b072bb35d27a7fcbde]
+catalognumber = "LACA-9516~7"
+date = "2017-06-28"
+album = "TVアニメ『アリスと蔵六』オリジナルサウンドトラック Imagination Wondersound Original Soundtrack, Vocal"
+tracks = [
+    [1, "Alice’s Dream", "TO-MAS", 0],
+    [2, "Under The Tree", "TO-MAS", 0],
+    [3, "ワンダードライブ (TV-SIZE)", "ORESAMA", 0],
+    [4, "Watching the Watch", "TO-MAS", 0],
+    [5, "White Rabbit", "TO-MAS", 0],
+    [6, "Oh Dear! Oh Dear!", "TO-MAS", 0],
+    [7, "Rabbit Hall", "TO-MAS", 0],
+    [8, "Down, down, down", "TO-MAS", 0],
+    [9, "How Funny!", "TO-MAS", 0],
+    [10, "Eat Me Drink Me", "TO-MAS", 0],
+    [11, "Unbirthday", "TO-MAS", 0],
+    [12, "Straight-laced Walrus", "TO-MAS", 0],
+    [13, "Pool of Tears", "TO-MAS", 0],
+    [14, "Simple Sorrows, Simple Joys", "TO-MAS", 0],
+    [15, "Quadrille", "TO-MAS", 0],
+    [16, "Frog-Footman", "TO-MAS", 0],
+    [17, "Oh, you foolish", "TO-MAS", 0],
+    [18, "Through the Looking Glass", "TO-MAS", 0],
+    [19, "Pig and Pepper", "TO-MAS", 0],
+    [20, "Caucus-Race", "TO-MAS", 0],
+    [21, "Gentle Hand", "TO-MAS", 0],
+    [22, "The Garden of Live Flowers", "TO-MAS", 0],
+    [23, "All in the golden afternoon", "TO-MAS", 0],
+    [24, "A childish story", "TO-MAS", 0],
+    [25, "Chant (TV-SIZE)", "toi toy toi (kotringo edition)", 0],
+]
+links = ["https://musicbrainz.org/release/58fec270-5071-4baf-93c5-112e65354d90", "https://vgmdb.net/album/67255"]
+
+[eb7707bc6534c02d159363d93bfb4900]
+catalognumber = "LACA-9516~7"
+date = "2017-06-28"
+album = "TVアニメ『アリスと蔵六』オリジナルサウンドトラック Imagination Wondersound Original Soundtrack"
+tracks = [
+    [1, "Preface", "TO-MAS", 0],
+    [2, "Painted Rose", "TO-MAS", 0],
+    [3, "Croquet", "TO-MAS", 0],
+    [4, "Tweedledum and Tweedledee", "TO-MAS", 0],
+    [5, "“TRUMP”", "TO-MAS", 0],
+    [6, "Guy Fawkes Day", "TO-MAS", 0],
+    [7, "Things before they happen", "TO-MAS", 0],
+    [8, "Meaning of name", "TO-MAS", 0],
+    [9, "Dormouse", "TO-MAS", 0],
+    [10, "Chess Game", "TO-MAS", 0],
+    [11, "asleep again", "TO-MAS", 0],
+    [12, "Which dreamed it?", "TO-MAS", 0],
+    [13, "“forget”", "TO-MAS", 0],
+    [14, "The Red Queen", "TO-MAS", 0],
+    [15, "Grin like a Cheshire cat", "TO-MAS", 0],
+    [16, "Picture book", "TO-MAS", 0],
+    [17, "Our Fairy-Tale", "TO-MAS", 0],
+    [18, "March Hare", "TO-MAS", 0],
+    [19, "Mad Hatter", "TO-MAS", 0],
+    [20, "Mad Tea-Party", "TO-MAS", 0],
+    [21, "Jabberwocky", "TO-MAS", 0],
+    [22, "Silvery Mist", "TO-MAS", 0],
+    [23, "memories of wonderland", "TO-MAS", 0],
+    [24, "Waking", "TO-MAS", 0],
+]
+links = ["https://musicbrainz.org/release/58fec270-5071-4baf-93c5-112e65354d90", "https://vgmdb.net/album/67255"]
+
+[75b5ca02826c58febbddf2beefc726b4]
+catalognumber = "BCXA-1243"
+date = "2017-07-28"
+album = "アリスと蔵六 スペシャルドラマCD vol.1「紗名と動物園と」"
+tracks = [
+    [1, "紗名と動物園と #01", "", 0],
+    [2, "紗名と動物園と #02", "", 0],
+    [3, "紗名と動物園と #03", "", 0],
+    [4, "紗名と動物園と #04", "", 0],
+    [5, "紗名と動物園と #05", "", 0],
+    [6, "紗名と動物園と #06", "", 0],
+    [7, "紗名と動物園と #07", "", 0],
+    [8, "紗名と動物園と #08", "", 0],
+]
+links = ["https://vgmdb.net/album/69343"]
+
+[1a1ca6249fe18a9d2393c0343d09a406]
+catalognumber = "BCXA-1244"
+date = "2017-10-27"
+album = "アリスと蔵六 スペシャルドラマCD vol.2「紗名とケーキとともだちと」"
+tracks = [
+    [1, "紗名とケーキとともだちと #01", "", 0],
+    [2, "紗名とケーキとともだちと #02", "", 0],
+    [3, "紗名とケーキとともだちと #03", "", 0],
+    [4, "紗名とケーキとともだちと #04", "", 0],
+    [5, "紗名とケーキとともだちと #05", "", 0],
+    [6, "紗名とケーキとともだちと #06", "", 0],
+    [7, "紗名とケーキとともだちと #07", "", 0],
+    [8, "紗名とケーキとともだちと #08", "", 0],
+]
+links = ["https://vgmdb.net/album/69344"]

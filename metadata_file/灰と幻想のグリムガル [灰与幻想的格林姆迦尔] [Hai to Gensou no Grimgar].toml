@@ -1,0 +1,199 @@
+# =============================================================================
+# No Comment
+# =============================================================================
+
+
+[a657dc5149f4cef8dc7bd52a3b7f3ef1]
+catalognumber = "THCS-60084"
+date = "2016-02-17"
+album = "Knew day / (K)NoW_NAME"
+tracks = [
+    [1, "Knew day", "(K)NoW_NAME", 0],
+    [2, "Stand on the Ground", "(K)NoW_NAME", 0],
+    [3, "Nutrient", "(K)NoW_NAME", 0],
+    [4, "Knew day (Instrumental)", "(K)NoW_NAME", 0],
+    [5, "Stand on the Ground (Instrumental)", "(K)NoW_NAME", 0],
+    [6, "Nutrient (Instrumental)", "(K)NoW_NAME", 0],
+]
+links = ["https://musicbrainz.org/release/1091c51b-0624-4bab-8a95-be84077e316f", "https://vgmdb.net/album/55944"]
+
+[7bc410e596c7e83621c37838a41e3c48]
+catalognumber = "THCS-60085"
+date = "2016-02-17"
+album = "Harvest / (K)NoW_NAME"
+tracks = [
+    [1, "Harvest", "(K)NoW_NAME", 0],
+    [2, "seeds", "(K)NoW_NAME", 0],
+    [3, "rainy tone", "(K)NoW_NAME", 0],
+    [4, "Harvest (Instrumental)", "(K)NoW_NAME", 0],
+    [5, "seeds (Instrumental)", "(K)NoW_NAME", 0],
+    [6, "rainy tone (Instrumental)", "(K)NoW_NAME", 0],
+]
+links = ["https://musicbrainz.org/release/6db5177b-0f10-42b8-b476-cce676005364", "https://vgmdb.net/album/55945"]
+
+[ebaac01a7b750eabc2c29f0a92c89f49]
+catalognumber = "THCS-60087"
+date = "2016-03-16"
+album = "灰と幻想のグリムガル キャラクターソングVol.2 / シホル (CV:照井春佳)"
+tracks = [
+    [1, "ひだまりの約束", "シホル(CV:照井春佳)", 0],
+    [2, "chouchou-magie", "シホル(CV:照井春佳)", 0],
+    [3, "ひだまりの約束 (Instrumental)", "シホル(CV:照井春佳)", 0],
+    [4, "chouchou-magie (Instrumental)", "シホル(CV:照井春佳)", 0],
+]
+links = ["https://musicbrainz.org/release/b42949e5-c4e0-4fa6-b8ed-7d61ecd83c07", "https://vgmdb.net/album/56623"]
+
+[bc41a5b812cfbdb27e0b0899bccdc6e8]
+catalognumber = "THCS-60088"
+date = "2016-03-16"
+album = "灰と幻想のグリムガル キャラクターソングVol.3 / メリイ(CV:安済知佳)"
+tracks = [
+    [1, "Trusting", "メリイ(CV:安済知佳)", 0],
+    [2, "Memories", "メリイ(CV:安済知佳)", 0],
+    [3, "Trusting (Instrumental)", "メリイ(CV:安済知佳)", 0],
+    [4, "Memories (Instrumental)", "メリイ(CV:安済知佳)", 0],
+]
+links = ["https://musicbrainz.org/release/fb0fe4c6-0c42-467a-a5db-9e234974e2b0", "https://vgmdb.net/album/56624"]
+
+[8c3db37eceb0e618982467189eac0a05]
+catalognumber = "THCS-60086"
+date = "2016-03-16"
+album = "灰と幻想のグリムガル キャラクターソングVol.1 / ユメ (CV:小松未可子)"
+tracks = [
+    [1, "おっきめどりいむ", "ユメ(CV:小松未可子)", 0],
+    [2, "わんだあらんど♪", "ユメ(CV:小松未可子)", 0],
+    [3, "おっきめどりいむ (Instrumental)", "ユメ(CV:小松未可子)", 0],
+    [4, "わんだあらんど♪ (Instrumental)", "ユメ(CV:小松未可子)", 0],
+]
+links = ["https://musicbrainz.org/release/cd43be68-7290-4ee9-a515-b8032815eae9", "https://vgmdb.net/album/56622"]
+
+[9e30d6c91e1125f3ac5f6647b97e959e]
+catalognumber = "THCA-60094"
+date = "2016-05-18"
+album = "TVアニメ「灰と幻想のグリムガル」CD-BOX 『Grimgar, Ashes and Illusions \"BEST\"』 Disc 1 (CD) [THCA-60094-1]"
+tracks = [
+    [1, "Knew day", "(K)NoW_NAME", 0],
+    [2, "Head Wind", "(K)NoW_NAME", 0],
+    [3, "Crisp morning", "(K)NoW_NAME", 0],
+    [4, "Innocent gait", "(K)NoW_NAME", 0],
+    [5, "Vain effort", "(K)NoW_NAME", 0],
+    [6, "Brave Storm", "(K)NoW_NAME", 0],
+    [7, "Soaking", "(K)NoW_NAME", 0],
+    [8, "seeds", "(K)NoW_NAME", 0],
+    [9, "Plant", "(K)NoW_NAME", 0],
+    [10, "Germination", "(K)NoW_NAME", 0],
+    [11, "cloudiness", "(K)NoW_NAME", 0],
+    [12, "crepuscular rays", "(K)NoW_NAME", 0],
+    [13, "Stand on the Ground", "(K)NoW_NAME", 0],
+    [14, "mild climate", "(K)NoW_NAME", 0],
+    [15, "Up draft", "(K)NoW_NAME", 0],
+    [16, "thunder", "(K)NoW_NAME", 0],
+    [17, "Gloomy", "(K)NoW_NAME", 0],
+    [18, "rainy tone", "(K)NoW_NAME", 0],
+    [19, "Drop", "(K)NoW_NAME", 0],
+    [20, "drizzle", "(K)NoW_NAME", 0],
+    [21, "go at ease", "(K)NoW_NAME", 0],
+    [22, "Out of place", "(K)NoW_NAME", 0],
+    [23, "Weariness", "(K)NoW_NAME", 0],
+    [24, "Haze", "(K)NoW_NAME", 0],
+]
+links = ["https://musicbrainz.org/release/4745c9ef-8378-4a93-831b-b4df7ead1332", "https://vgmdb.net/album/57618"]
+
+[c608fc81ffd3fb33f39392a10c07eee0]
+catalognumber = "THCA-60094"
+date = "2016-05-18"
+album = "TVアニメ「灰と幻想のグリムガル」CD-BOX 『Grimgar, Ashes and Illusions \"BEST\"』 Disc 2 (CD) [THCA-60094-2]"
+tracks = [
+    [1, "deep darkness", "(K)NoW_NAME", 0],
+    [2, "daybreak", "(K)NoW_NAME", 0],
+    [3, "Nutrient", "(K)NoW_NAME", 0],
+    [4, "Growing", "(K)NoW_NAME", 0],
+    [5, "Harvest (Shihoru ver.)", "シホル(CV:照井春佳)", 0],
+    [6, "sun will rise", "(K)NoW_NAME", 0],
+    [7, "moonlight", "(K)NoW_NAME", 0],
+    [8, "Swelling of Buds", "(K)NoW_NAME", 0],
+    [9, "Irregular nuts", "(K)NoW_NAME", 0],
+    [10, "Stable roots", "(K)NoW_NAME", 0],
+    [11, "Bloom soon", "(K)NoW_NAME", 0],
+    [12, "pest", "(K)NoW_NAME", 0],
+    [13, "beautiful flower", "(K)NoW_NAME", 0],
+    [14, "purification", "(K)NoW_NAME", 0],
+    [15, "Sudden Storm", "(K)NoW_NAME", 0],
+    [16, "Resist", "(K)NoW_NAME", 0],
+    [17, "relief", "(K)NoW_NAME", 0],
+    [18, "Disaster", "(K)NoW_NAME", 0],
+    [19, "Nothing", "(K)NoW_NAME", 0],
+    [20, "Cultivate", "(K)NoW_NAME", 0],
+    [21, "Every day", "(K)NoW_NAME", 0],
+    [22, "Harvest", "(K)NoW_NAME", 0],
+]
+links = ["https://musicbrainz.org/release/4745c9ef-8378-4a93-831b-b4df7ead1332", "https://vgmdb.net/album/57618"]
+
+[8d1782440e26e55e0c15d92587cdc567]
+catalognumber = "THCA-60094"
+date = "2016-05-18"
+album = "TVアニメ「灰と幻想のグリムガル」CD-BOX 『Grimgar, Ashes and Illusions \"BEST\"』 Disc 3 (Blu-ray) [THCA-60094-3]"
+tracks = [
+    [1, "Head Wind", "AIJ", 0],
+    [2, "Brave Storm", "AIJ", 0],
+    [3, "seeds", "NIKIIE", 0],
+    [4, "Stand on the Ground", "Ayaka Tachibana", 0],
+    [5, "rainy tone", "NIKIIE", 0],
+    [6, "Nutrient", "Ayaka Tachibana", 0],
+    [7, "Growing", "Ayaka Tachibana", 0],
+    [8, "sun will rise", "NIKIIE", 0],
+    [9, "Swelling of Buds", "AIJ", 0],
+    [10, "Sudden Storm", "AIJ", 0],
+    [11, "Cultivate", "NIKIIE", 0],
+    [12, "Knew day", "Ayaka Tachibana", 0],
+    [13, "Harvest", "NIKIIE", 0],
+    [14, "Knew day (Goblin Music Video)", "Ayaka Tachibana", 0],
+]
+links = ["https://musicbrainz.org/release/4745c9ef-8378-4a93-831b-b4df7ead1332", "https://vgmdb.net/album/57618"]
+
+[b17ec3ae00ed65deb208d3f202ef6f5f]
+catalognumber = "OVCB-0003"
+date = "2018-06-25"
+album = "灰と幻想のグリムガル level. unk ゆきて帰りし地のエニグマ"
+tracks = []
+links = ["https://vgmdb.net/album/75915"]
+
+[479cc2ee249c40475f110e1e810da521]
+catalognumber = "THCA-60235"
+date = "2019-01-16"
+album = "TVアニメ「灰と幻想のグリムガル」CD-BOX2 『Grimgar, Ashes and Illusions \"ENCORE\"』 Drama Disc 1"
+tracks = [
+    [1, "おれたちは前に進んでいるか?", "ハルヒロ, ランタ, モグゾー, ユメ, シホル, メリイ, キッカワ, ハヤシ, 一角獣", 0],
+    [2, "Your song (Short ver.)", "(K)NoW_NAME", 0],
+    [3, "『彼女』のギター", "ハルヒロ, ランタ, モグゾー, ユメ, シホル, メリイ, キッカワ, ハヤシ, 一角獣", 0],
+    [4, "理由なんてそれぞれでいい", "ハルヒロ, ランタ, モグゾー, ユメ, シホル, メリイ, キッカワ, ハヤシ, 一角獣", 0],
+    [5, "冒険ですか? 仕事ですか?", "ハルヒロ, ランタ, モグゾー, ユメ, シホル, メリイ, キッカワ, ハヤシ, 一角獣", 0],
+    [6, "星空の下で", "ハルヒロ, ランタ, モグゾー, ユメ, シホル, メリイ, キッカワ, ハヤシ, 一角獣", 0],
+]
+links = ["https://musicbrainz.org/release/f67bd568-fec2-4f3f-88f1-705318f389bd", "https://vgmdb.net/album/81910"]
+
+[7a03c19a2d4ca713a80ce48eb7d10f67]
+catalognumber = "THCA-60235"
+date = "2019-01-16"
+album = "TVアニメ「灰と幻想のグリムガル」CD-BOX2 『Grimgar, Ashes and Illusions \"ENCORE\"』 Drama Disc 2"
+tracks = [
+    [1, "生きているかぎり旅は続く", "ハルヒロ, ランタ, モグゾー, ユメ, シホル, メリイ, キッカワ, ハヤシ, 一角獣", 0],
+    [2, "勇気", "ハルヒロ, ランタ, モグゾー, ユメ, シホル, メリイ, キッカワ, ハヤシ, 一角獣", 0],
+    [3, "伝説の一角獣を探して", "ハルヒロ, ランタ, モグゾー, ユメ, シホル, メリイ, キッカワ, ハヤシ, 一角獣", 0],
+    [4, "今日を生きろ", "ハルヒロ, ランタ, モグゾー, ユメ, シホル, メリイ, キッカワ, ハヤシ, 一角獣", 0],
+    [5, "Our song (Short ver.)", "(K)NoW_NAME", 0],
+]
+links = ["https://musicbrainz.org/release/f67bd568-fec2-4f3f-88f1-705318f389bd", "https://vgmdb.net/album/81910"]
+
+[7899257959bf6c948280777580f6c391]
+catalognumber = "THCA-60235"
+date = "2019-01-16"
+album = "TVアニメ「灰と幻想のグリムガル」CD-BOX2 『Grimgar, Ashes and Illusions \"ENCORE\"』 Vocal"
+tracks = [
+    [1, "Your song", "(K)NoW_NAME", 0],
+    [2, "starlight", "(K)NoW_NAME", 0],
+    [3, "Before dawn", "(K)NoW_NAME", 0],
+    [4, "Luster", "(K)NoW_NAME", 0],
+    [5, "Our song", "(K)NoW_NAME", 0],
+]
+links = ["https://musicbrainz.org/release/f67bd568-fec2-4f3f-88f1-705318f389bd", "https://vgmdb.net/album/81910"]
