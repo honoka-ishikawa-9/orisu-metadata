@@ -1,0 +1,190 @@
+# =============================================================================
+# No Comment
+# =============================================================================
+
+
+[159b008f2ffdf56e60efe9c6ddce3945]
+catalognumber = "PCCG-01550"
+date = "2016-09-14"
+album = "映画「聲の形」オリジナルサウンドトラック a shape of light [形態B] Disc 1"
+tracks = [
+    [1, "tre", "牛尾憲輔", 0],
+    [2, "inv (I.i)", "牛尾憲輔", 0],
+    [3, "roh", "牛尾憲輔", 0],
+    [4, "lvs", "牛尾憲輔", 0],
+    [5, "inv (I.ii)", "牛尾憲輔", 0],
+    [6, "rev", "牛尾憲輔", 0],
+    [7, "inv (I.iii)", "牛尾憲輔", 0],
+    [8, "lvs (var)", "牛尾憲輔", 0],
+    [9, "thn", "牛尾憲輔", 0],
+    [10, "lit", "牛尾憲輔", 0],
+    [11, "bnw", "牛尾憲輔", 0],
+    [12, "htb", "牛尾憲輔", 0],
+    [13, "bll", "牛尾憲輔", 0],
+    [14, "acc", "牛尾憲輔", 0],
+    [15, "int", "牛尾憲輔", 0],
+    [16, "flw", "牛尾憲輔", 0],
+    [17, "mon", "牛尾憲輔", 0],
+    [18, "maw", "牛尾憲輔", 0],
+    [19, "inv (II.i)", "牛尾憲輔", 0],
+    [20, "van", "牛尾憲輔", 0],
+    [21, "inv (II.ii)", "牛尾憲輔", 0],
+    [22, "inv (II.iii)", "牛尾憲輔", 0],
+    [23, "sig", "牛尾憲輔", 0],
+    [24, "aft", "牛尾憲輔", 0],
+    [25, "inv (II.iv)", "牛尾憲輔", 0],
+    [26, "flt", "牛尾憲輔", 0],
+    [27, "prc", "牛尾憲輔", 0],
+    [28, "pst", "牛尾憲輔", 0],
+    [29, "inv (II.v)", "牛尾憲輔", 0],
+    [30, "btf", "牛尾憲輔", 0],
+    [31, "van (var)", "牛尾憲輔", 0],
+    [32, "sus", "牛尾憲輔", 0],
+    [33, "frc", "牛尾憲輔", 0],
+    [34, "inv (II.vi)", "牛尾憲輔", 0],
+    [35, "qut", "牛尾憲輔", 0],
+    [36, "svg", "牛尾憲輔", 0],
+    [37, "slt", "牛尾憲輔", 0],
+    [38, "Invention No.1 C dur (LastPart)", "牛尾憲輔", 0],
+    [39, "lit (var)", "牛尾憲輔", 0],
+]
+links = ["https://musicbrainz.org/release/10e90f6a-6ccb-427e-9586-6efeb82d5b0e", "https://vgmdb.net/album/60312"]
+
+[c5ef6a92edd96af0610d45ed7f650671]
+catalognumber = "PCCG-01550"
+date = "2016-09-14"
+album = "映画「聲の形」オリジナルサウンドトラック a shape of light [形態B] Disc 2"
+tracks = [
+    [1, "heart beat", "牛尾憲輔", 0],
+    [2, "round", "牛尾憲輔", 0],
+    [3, "into the sparkle", "牛尾憲輔", 0],
+    [4, "black and white", "牛尾憲輔", 0],
+    [5, "(i can) say nothing", "牛尾憲輔", 0],
+    [6, "night lights", "牛尾憲輔", 0],
+    [7, "blue blur", "牛尾憲輔", 0],
+    [8, "vignette", "牛尾憲輔", 0],
+    [9, "narrow road", "牛尾憲輔", 0],
+    [10, "welcome to the park", "牛尾憲輔", 0],
+    [11, "is your hair real?", "牛尾憲輔", 0],
+    [12, "laser", "牛尾憲輔", 0],
+    [13, "macchina eko", "牛尾憲輔", 0],
+    [14, "green", "牛尾憲輔", 0],
+    [15, "sunlight", "牛尾憲輔", 0],
+    [16, "sketch no.19", "牛尾憲輔", 0],
+    [17, "sustain", "牛尾憲輔", 0],
+    [18, "no one here", "牛尾憲輔", 0],
+    [19, "your silent portrait", "牛尾憲輔", 0],
+    [20, "fractal", "牛尾憲輔", 0],
+    [21, "flare", "牛尾憲輔", 0],
+    [22, "speed of youth", "牛尾憲輔", 0],
+]
+links = ["https://musicbrainz.org/release/10e90f6a-6ccb-427e-9586-6efeb82d5b0e", "https://vgmdb.net/album/60312"]
+
+[f85e8e7930e6ff36fc29843763349262]
+catalognumber = "PCCG-01542"
+date = "2016-09-14"
+album = "映画「聲の形」オリジナルサウンドトラック a shape of light [形態A] Disc 1 [PCCG-01542-1]"
+tracks = [
+    [1, "tre", "牛尾憲輔", 0],
+    [2, "inv(I.i)", "牛尾憲輔", 0],
+    [3, "roh", "牛尾憲輔", 0],
+    [4, "lvs", "牛尾憲輔", 0],
+    [5, "inv(I.ii)", "牛尾憲輔", 0],
+    [6, "rev", "牛尾憲輔", 0],
+    [7, "inv(I.iii)", "牛尾憲輔", 0],
+    [8, "lvs(var)", "牛尾憲輔", 0],
+    [9, "thn", "牛尾憲輔", 0],
+    [10, "lit", "牛尾憲輔", 0],
+    [11, "bnw", "牛尾憲輔", 0],
+    [12, "htb", "牛尾憲輔", 0],
+    [13, "bll", "牛尾憲輔", 0],
+    [14, "acc", "牛尾憲輔", 0],
+    [15, "int", "牛尾憲輔", 0],
+    [16, "flw", "牛尾憲輔", 0],
+    [17, "mon", "牛尾憲輔", 0],
+    [18, "maw", "牛尾憲輔", 0],
+    [19, "inv(II.i)", "牛尾憲輔", 0],
+    [20, "van", "牛尾憲輔", 0],
+    [21, "inv(II.ii)", "牛尾憲輔", 0],
+    [22, "inv(II.iii)", "牛尾憲輔", 0],
+    [23, "sig", "牛尾憲輔", 0],
+    [24, "aft", "牛尾憲輔", 0],
+    [25, "inv(II.iv)", "牛尾憲輔", 0],
+    [26, "flt", "牛尾憲輔", 0],
+    [27, "prc", "牛尾憲輔", 0],
+    [28, "pst", "牛尾憲輔", 0],
+    [29, "inv(II.v)", "牛尾憲輔", 0],
+    [30, "btf", "牛尾憲輔", 0],
+    [31, "van(var)", "牛尾憲輔", 0],
+    [32, "sus", "牛尾憲輔", 0],
+    [33, "frc", "牛尾憲輔", 0],
+    [34, "inv(II.vi)", "牛尾憲輔", 0],
+    [35, "qut", "牛尾憲輔", 0],
+    [36, "svg", "牛尾憲輔", 0],
+    [37, "slt", "牛尾憲輔", 0],
+    [38, "Invention No.1 C dur (LastPart)", "牛尾憲輔", 0],
+    [39, "lit(var)", "牛尾憲輔", 0],
+]
+links = ["https://musicbrainz.org/release/e0efd813-087b-4306-8e44-e1c8beffdc77", "https://vgmdb.net/album/60230"]
+
+[5d5d7ed38be64e973c7b3ec3aa801576]
+catalognumber = "PCCG-01542"
+date = "2016-09-14"
+album = "映画「聲の形」オリジナルサウンドトラック a shape of light [形態A] Disc 2 [PCCG-01542-2]"
+tracks = [
+    [1, "heart beat", "牛尾憲輔", 0],
+    [2, "round", "牛尾憲輔", 0],
+    [3, "into the sparkle", "牛尾憲輔", 0],
+    [4, "black and white", "牛尾憲輔", 0],
+    [5, "(i can) say nothing", "牛尾憲輔", 0],
+    [6, "night lights", "牛尾憲輔", 0],
+    [7, "blue blur", "牛尾憲輔", 0],
+    [8, "vignette", "牛尾憲輔", 0],
+    [9, "narrow road", "牛尾憲輔", 0],
+    [10, "welcome to the park", "牛尾憲輔", 0],
+    [11, "is your hair real?", "牛尾憲輔", 0],
+    [12, "laser", "牛尾憲輔", 0],
+    [13, "macchina eko", "牛尾憲輔", 0],
+    [14, "green", "牛尾憲輔", 0],
+    [15, "sunlight", "牛尾憲輔", 0],
+    [16, "sketch no.19", "牛尾憲輔", 0],
+    [17, "sustain", "牛尾憲輔", 0],
+    [18, "no one here", "牛尾憲輔", 0],
+    [19, "your silent portrait", "牛尾憲輔", 0],
+    [20, "fractal", "牛尾憲輔", 0],
+    [21, "flare", "牛尾憲輔", 0],
+    [22, "speed of youth", "牛尾憲輔", 0],
+]
+links = ["https://musicbrainz.org/release/e0efd813-087b-4306-8e44-e1c8beffdc77", "https://vgmdb.net/album/60230"]
+
+[2702f190ab467a8426b932622d37ec02]
+catalognumber = "PCCA-15036"
+date = "2016-09-21"
+album = "恋をしたのは / aiko"
+tracks = [
+    [1, "恋をしたのは", "aiko", 0],
+    [2, "夏バテ", "aiko", 0],
+    [3, "微熱", "aiko", 0],
+    [4, "恋をしたのは (instrumental)", "aiko", 0],
+]
+links = ["https://musicbrainz.org/release/fbf8f090-cde3-4441-a20c-13e8b0386bff", "https://vgmdb.net/album/61191"]
+
+[d52d0ee722cda83ccf04c5f1bad788e2]
+catalognumber = "DSP-02131"
+date = "2017-05-17"
+album = "映画「聲の形」オリジナルサウンドトラック2　inner silence Disc 1 [DSP-02131-1]"
+tracks = [
+    [1, "inner silence part.i", "牛尾憲輔", 0],
+]
+links = ["https://musicbrainz.org/release/cf2bafab-a772-4dc3-99a9-2baccfbcc7f5", "https://vgmdb.net/album/68331"]
+
+[774f4513527104a0b6ed0eb8a056a910]
+catalognumber = "DSP-02131"
+date = "2017-05-17"
+album = "映画「聲の形」オリジナルサウンドトラック2　inner silence Disc 2 [DSP-02131-2]"
+tracks = [
+    [1, "inner silence part.ii", "牛尾憲輔", 0],
+    [2, "inner silence part.iii", "牛尾憲輔", 0],
+    [3, "inner silence part.iv", "牛尾憲輔", 0],
+]
+links = ["https://musicbrainz.org/release/cf2bafab-a772-4dc3-99a9-2baccfbcc7f5", "https://vgmdb.net/album/68331"]
