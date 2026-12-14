@@ -1,0 +1,161 @@
+# =============================================================================
+# No Comment
+# =============================================================================
+
+
+[48b72a165be885408976faabfd2604f1]
+catalognumber = "ZMCZ-16331"
+date = "2023-01-25"
+album = "灯火 / nonoc"
+tracks = [
+    [1, "灯火", "nonoc", 0],
+    [2, "ラスター", "nonoc", 0],
+    [3, "endless tears", "nonoc", 0],
+    [4, "灯火 (instrumental)", "nonoc", 0],
+    [5, "ラスター (instrumental)", "nonoc", 0],
+    [6, "endless tears (instrumental)", "nonoc", 0],
+]
+links = ["https://musicbrainz.org/release/ac3aa80b-a773-4540-b3b8-8c74906ba4b5", "https://vgmdb.net/album/124191"]
+
+[f525aa9d7b718b161927ced30ce52f16]
+catalognumber = "ZMCZ-16585"
+date = "2023-03-29"
+album = "TVアニメ「スパイ教室」オリジナルサウンドトラック"
+tracks = [
+    [1, "SPY ROOM", "藤澤慶昌", 0],
+    [2, "Everyday Life", "藤澤慶昌", 0],
+    [3, "Bustle About", "藤澤慶昌", 0],
+    [4, "Drive Into A Corner", "藤澤慶昌", 0],
+    [5, "Confusing", "藤澤慶昌", 0],
+    [6, "Casual Moment", "藤澤慶昌", 0],
+    [7, "Sagacity", "藤澤慶昌", 0],
+    [8, "Let's Hang Out", "藤澤慶昌", 0],
+    [9, "It Goes Smoothly", "藤澤慶昌", 0],
+    [10, "Prepare Well", "藤澤慶昌", 0],
+    [11, "MISSION", "藤澤慶昌", 0],
+    [12, "Chased Down", "藤澤慶昌", 0],
+    [13, "Mount an Offensive", "藤澤慶昌", 0],
+    [14, "Grievous Issue", "藤澤慶昌", 0],
+    [15, "Shut My Eyes", "藤澤慶昌", 0],
+    [16, "Don't Look Back On Our Past", "藤澤慶昌", 0],
+    [17, "Is That So?", "藤澤慶昌", 0],
+    [18, "Unusual Action", "藤澤慶昌", 0],
+    [19, "Bemused Expression", "藤澤慶昌", 0],
+    [20, "Conflict of Interest", "藤澤慶昌", 0],
+    [21, "Spooky Enemy", "藤澤慶昌", 0],
+    [22, "Bloodlessness", "藤澤慶昌", 0],
+    [23, "By Any Chance", "藤澤慶昌", 0],
+    [24, "New Help", "藤澤慶昌", 0],
+    [25, "In Danger", "藤澤慶昌", 0],
+    [26, "Take A Backseat", "藤澤慶昌", 0],
+    [27, "Hot Argument", "藤澤慶昌", 0],
+    [28, "Analysis", "藤澤慶昌", 0],
+    [29, "The Partner", "藤澤慶昌", 0],
+    [30, "From Now On", "藤澤慶昌", 0],
+    [31, "We Will Face Forward", "藤澤慶昌", 0],
+    [32, "Heart of Gold", "藤澤慶昌", 0],
+    [33, "Staring Eyes", "藤澤慶昌", 0],
+    [34, "Take It Easy", "藤澤慶昌", 0],
+    [35, "Made Up Mind", "藤澤慶昌", 0],
+    [36, "He Is Here", "藤澤慶昌", 0],
+    [37, "In Secret", "藤澤慶昌", 0],
+    [38, "Critical Moment", "藤澤慶昌", 0],
+    [39, "Dangerous MISSION", "藤澤慶昌", 0],
+    [40, "Back To The Wall", "藤澤慶昌", 0],
+    [41, "Burden of MISSION", "藤澤慶昌", 0],
+    [42, "Shoe Is On The Other Foot", "藤澤慶昌", 0],
+    [43, "There's Something", "藤澤慶昌", 0],
+    [44, "Veracity", "藤澤慶昌", 0],
+    [45, "Distant Memory", "藤澤慶昌", 0],
+    [46, "Veridicality", "藤澤慶昌", 0],
+    [47, "On A MISSION", "藤澤慶昌", 0],
+    [48, "You've Come A Long Way", "藤澤慶昌", 0],
+    [49, "Determination", "藤澤慶昌", 0],
+    [50, "Hiding My Heart", "藤澤慶昌", 0],
+    [51, "Awakeness", "藤澤慶昌", 0],
+    [52, "Formidable Barrier", "藤澤慶昌", 0],
+    [53, "Read Minds", "藤澤慶昌", 0],
+    [54, "Antagonist", "藤澤慶昌", 0],
+    [55, "She Is Stark Raving Mad", "藤澤慶昌", 0],
+    [56, "Enticement", "藤澤慶昌", 0],
+    [57, "My Time", "藤澤慶昌", 0],
+    [58, "Incursion", "藤澤慶昌", 0],
+    [59, "You Can't Miss It", "藤澤慶昌", 0],
+    [60, "Bad Feeling", "藤澤慶昌", 0],
+    [61, "Uncertain Risk", "藤澤慶昌", 0],
+    [62, "Unity", "藤澤慶昌", 0],
+    [63, "All Together", "藤澤慶昌", 0],
+]
+links = ["https://musicbrainz.org/release/d4d73864-b63e-4a09-a68b-74bbb91246e8", "https://vgmdb.net/album/127711"]
+
+[5e89ed14cbc8e03cb3b055c1533ea3e7]
+catalognumber = "ZMCZ-16531"
+date = "2023-03-29"
+album = "TVアニメ「スパイ教室」スペシャルエンディングテーマCD File.01"
+tracks = [
+    [1, "Fool on the secret", "エルナ (CV:水瀬いのり)", 0],
+    [2, "DON'T", "ジビア (CV:東山奈央)", 0],
+    [3, "Fool on the secret (instrumental)", "エルナ (CV:水瀬いのり)", 0],
+    [4, "DON'T (instrumental)", "ジビア (CV:東山奈央)", 0],
+]
+links = ["https://musicbrainz.org/release/15275ee4-d344-4af4-a3c6-577953fefef1", "https://vgmdb.net/album/126383"]
+
+[158d52317534375ed4dde8b252041f30]
+catalognumber = "ZMCZ-16532"
+date = "2023-04-26"
+album = "TVアニメ「スパイ教室」スペシャルエンディングテーマCD File.02"
+tracks = [
+    [1, "SPARKLEscape", "サラ (CV:佐倉綾音)", 0],
+    [2, "偽りない幸福を", "グレーテ (CV:伊藤美来)", 0],
+    [3, "SPARKLEscape (instrumental)", "サラ (CV:佐倉綾音)", 0],
+    [4, "偽りない幸福を (instrumental)", "グレーテ (CV:伊藤美来)", 0],
+]
+links = ["https://musicbrainz.org/release/cd715fa4-d798-41c8-8e0a-cc1dad1c70cf", "https://vgmdb.net/album/126384"]
+
+[8ab83cfc33534c962cfa1c2de6e1d2b7]
+catalognumber = "ZMCZ-16752"
+date = "2023-08-02"
+album = "ニューサンス / sajou no hana"
+tracks = [
+    [1, "ニューサンス", "sajou no hana", 0],
+    [2, "影裏", "sajou no hana", 0],
+    [3, "ニューサンス (instrumental)", "sajou no hana", 0],
+    [4, "影裏 (instrumental)", "sajou no hana", 0],
+]
+links = ["https://musicbrainz.org/release/1d1bb1f4-7e5d-45dd-beba-89f185183aaa", "https://vgmdb.net/album/129752"]
+
+[542d79ae5512fc930e0aff94b4f721d0]
+catalognumber = "ZMCZ-16751"
+date = "2023-08-02"
+album = "楽園 / nonoc"
+tracks = [
+    [1, "楽園", "nonoc", 0],
+    [2, "HERO", "nonoc", 0],
+    [3, "楽園 (instrumental)", "nonoc", 0],
+    [4, "HERO (instrumental)", "nonoc", 0],
+]
+links = ["https://musicbrainz.org/release/0b8c7635-b837-4418-88b5-66b4f5911fe0", "https://vgmdb.net/album/129751"]
+
+[df7848a8b50e128836b05376574ee945]
+catalognumber = "ZMCZ-16533"
+date = "2023-09-27"
+album = "TVアニメ「スパイ教室」スペシャルエンディングテーマCD File.03"
+tracks = [
+    [1, "Pausing Shutter", "モニカ (CV:悠木碧)", 0],
+    [2, "ドレス・ハート・ルージュ", "ティア (CV:上坂すみれ)", 0],
+    [3, "Pausing Shutter (instrumental)", "モニカ (CV:悠木碧)", 0],
+    [4, "ドレス・ハート・ルージュ (instrumental)", "ティア (CV:上坂すみれ)", 0],
+]
+links = ["https://musicbrainz.org/release/76998ed7-632a-43d2-8520-88c83b011838", "https://vgmdb.net/album/131664"]
+
+[461e51ffdb5fda125afc7a3646aa44f0]
+catalognumber = "ZMCZ-16534"
+date = "2023-10-25"
+album = "TVアニメ「スパイ教室」スペシャルエンディングテーマCD File.04"
+tracks = [
+    [1, "Pureness×Careless", "アネット (CV:楠木ともり)", 0],
+    [2, "花の日", "リリィ (CV:雨宮天)", 0],
+    [3, "Pureness×Careless (instrumental)", "アネット (CV:楠木ともり)", 0],
+    [4, "花の日 (instrumental)", "リリィ (CV:雨宮天)", 0],
+]
+links = ["https://musicbrainz.org/release/e625a297-0590-4831-8489-dd54924fce0e", "https://vgmdb.net/album/131665"]

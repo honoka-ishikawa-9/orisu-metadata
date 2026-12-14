@@ -1,0 +1,227 @@
+# =============================================================================
+# No Comment
+# =============================================================================
+
+
+[cdd7a563f603dc981784bbe68957a124]
+catalognumber = "N/A"
+date = "2022-01-01"
+album = "群青 Love theory / HAM"
+tracks = [
+    [1, "群青 Love theory", "HAM(美波(CV:高木美佑)遥(CV:天海由梨奈)彩花(CV:後藤彩佐))", 0],
+    [2, "群青 Love theory / 美波Ver.", "美波(CV:高木美佑)", 0],
+    [3, "群青 Love theory / 遥Ver.", "遥(CV:天海由梨奈)", 0],
+    [4, "群青 Love theory / 彩花Ver.", "彩花(CV:後藤彩佐)", 0],
+]
+links = ["https://musicbrainz.org/release/48b25a14-479c-41c0-84cc-e8c971a26a1d", "https://vgmdb.net/album/116698"]
+
+[ba371e3e99d2d83749eb742d6c075d2b]
+catalognumber = "PCSP-06273"
+date = "2025-01-25"
+album = "My treasure! / 青羽美波(CV:高木美佑)"
+tracks = [
+    [1, "My treasure!", "青羽美波(CV:高木美佑)", 0],
+    [2, "My treasure! (Instrumental)", "青羽美波(CV:高木美佑)", 0],
+]
+links = ["https://musicbrainz.org/release/7b5a2ffb-06b7-45d8-a5fa-295fbc5e3a39", "https://vgmdb.net/album/146294"]
+
+[1c1089b5cfa1b42b42de679e4fdbb23d]
+catalognumber = "PCCG-02429"
+date = "2025-02-19"
+album = "「空色ユーティリティ」キャラクターソング・ミニアルバム"
+tracks = [
+    [1, "First Step", "HAM", 0],
+    [2, "My treasure!", "青羽美波(CV:高木美佑)", 0],
+    [3, "Play well!!!", "茜遥(CV:天海由梨奈)", 0],
+    [4, "Have a good Game", "星美彩花(CV:後藤彩佐)", 0],
+    [5, "Diary", "HAM", 0],
+    [6, "ゲットまぢっく☆HAM式", "HAM", 0],
+    [7, "First Step (Instrumental)", "HAM", 0],
+    [8, "My treasure! (Instrumental)", "青羽美波(CV:高木美佑)", 0],
+    [9, "Play well!!! (Instrumental)", "茜遥(CV:天海由梨奈)", 0],
+    [10, "Have a good Game (Instrumental)", "星美彩花(CV:後藤彩佐)", 0],
+    [11, "Diary (Instrumental)", "HAM", 0],
+    [12, "ゲットまぢっく☆HAM式 (Instrumental)", "HAM", 0],
+]
+links = ["https://musicbrainz.org/release/fe1e7364-ae07-49af-93bc-20a5f23ca222", "https://vgmdb.net/album/146312"]
+
+[1225fdc7496ebb5e3fb54f2481ff8977]
+catalognumber = "PCCG-02427"
+date = "2025-02-19"
+album = "L'oN/主人公になろう! feat.鈴木愛理 / オーイシマサヨシ [花子くん盤]"
+tracks = [
+    [1, "L'oN", "オーイシマサヨシ", 0],
+    [2, "主人公になろう!", "オーイシマサヨシ feat. 鈴木愛理", 0],
+    [3, "L'oN (TV edit.)", "オーイシマサヨシ", 0],
+    [4, "主人公になろう! (TV edit.)", "オーイシマサヨシ feat. 鈴木愛理", 0],
+    [5, "L'oN (instrumental)", "オーイシマサヨシ", 0],
+    [6, "主人公になろう! (instrumental)", "オーイシマサヨシ feat. 鈴木愛理", 0],
+]
+links = ["https://musicbrainz.org/release/67eee050-1b10-4f8e-8874-e5b384c55c1f", "https://vgmdb.net/album/147788"]
+
+[a743a1ec52383cb83c72e1a47135a74f]
+catalognumber = "PCCG-02425"
+date = "2025-02-19"
+album = "主人公になろう! feat.鈴木愛理/L'oN / オーイシマサヨシ Vocal, Video"
+tracks = [
+    [1, "主人公になろう! (Official Video)", "オーイシマサヨシ feat. 鈴木愛理", 0],
+    [2, "主人公になろう! (Behind The Scenes)", "オーイシマサヨシ feat. 鈴木愛理", 0],
+]
+links = ["https://musicbrainz.org/release/8adc18bf-5f78-4b11-a6e4-f72cf92dec18", "https://vgmdb.net/album/147787"]
+
+[071e72ea13bc82f57e282205b80d195a]
+catalognumber = "PCCG-02425"
+date = "2025-02-19"
+album = "主人公になろう! feat.鈴木愛理/L'oN / オーイシマサヨシ Vocal"
+tracks = [
+    [1, "主人公になろう!", "オーイシマサヨシ feat. 鈴木愛理", 0],
+    [2, "L'oN", "オーイシマサヨシ", 0],
+    [3, "主人公になろう! (TV edit.)", "オーイシマサヨシ feat. 鈴木愛理", 0],
+    [4, "L'oN (TV edit.)", "オーイシマサヨシ", 0],
+    [5, "主人公になろう! (instrumental)", "オーイシマサヨシ feat. 鈴木愛理", 0],
+    [6, "L'oN (instrumental)", "オーイシマサヨシ", 0],
+]
+links = ["https://musicbrainz.org/release/8adc18bf-5f78-4b11-a6e4-f72cf92dec18", "https://vgmdb.net/album/147787"]
+
+[32e727ae24c8b336ca7a3e314223488f]
+catalognumber = "PCCG-02426"
+date = "2025-02-19"
+album = "主人公になろう! feat.鈴木愛理/L'oN / オーイシマサヨシ [空色盤]"
+tracks = [
+    [1, "主人公になろう!", "オーイシマサヨシ feat. 鈴木愛理", 0],
+    [2, "L'oN", "オーイシマサヨシ", 0],
+    [3, "主人公になろう! (TV edit.)", "オーイシマサヨシ feat. 鈴木愛理", 0],
+    [4, "L'oN (TV edit.)", "オーイシマサヨシ", 0],
+    [5, "主人公になろう! (instrumental)", "オーイシマサヨシ feat. 鈴木愛理", 0],
+    [6, "L'oN (instrumental)", "オーイシマサヨシ", 0],
+]
+links = ["https://musicbrainz.org/release/5df83563-8e1a-4c57-bd93-dbc0c197f0ba", "https://vgmdb.net/album/147789"]
+
+[14df102fbfcce413e64ff5d21a5d62aa]
+catalognumber = "PCCA-70584"
+date = "2025-02-19"
+album = "水平線"
+tracks = [
+    [1, "水平線", "矢作萌夏", 0],
+    [2, "いまうたうこの歌", "矢作萌夏", 0],
+    [3, "水平線 (Instrumental)", "矢作萌夏", 0],
+    [4, "いまうたうこの歌 (Instrumental)", "矢作萌夏", 0],
+]
+links = ["https://musicbrainz.org/release/05d19c35-3a49-4d57-b194-081a3e4d55e0"]
+
+[387ec16cf2dc2f6274a9e1906cba429e]
+catalognumber = "PCCG-02431"
+date = "2025-03-26"
+album = "「空色ユーティリティ」オリジナル・サウンドトラック Disc 1"
+tracks = [
+    [1, "はじまりの風", "daisuke horita", 0],
+    [2, "ぽこぽこ", "daisuke horita", 0],
+    [3, "どったん", "daisuke horita", 0],
+    [4, "ばったん", "daisuke horita", 0],
+    [5, "いつもの景色", "daisuke horita", 0],
+    [6, "いつもの景色 (light ver.)", "daisuke horita", 0],
+    [7, "エヴァーグリーン", "daisuke horita", 0],
+    [8, "キープグリーン", "daisuke horita", 0],
+    [9, "おじいちゃんず", "daisuke horita", 0],
+    [10, "おじょうちゃんず", "daisuke horita", 0],
+    [11, "教えてください!", "daisuke horita", 0],
+    [12, "教えてください! (light ver.)", "daisuke horita", 0],
+    [13, "また明日", "daisuke horita", 0],
+    [14, "また明日 (light ver.)", "daisuke horita", 0],
+    [15, "毎日がスペシャル", "daisuke horita", 0],
+    [16, "毎日がスペシャル (light ver.)", "daisuke horita", 0],
+    [17, "アカリのテーマ", "daisuke horita", 0],
+    [18, "エブリデイゴルフ", "daisuke horita", 0],
+    [19, "エブリデイゴルフ (light ver.)", "daisuke horita", 0],
+    [20, "ただいま", "daisuke horita", 0],
+    [21, "ただいま (light ver.)", "daisuke horita", 0],
+    [22, "はじまりの色", "daisuke horita", 0],
+    [23, "フェアウェイ", "daisuke horita", 0],
+    [24, "フェアウェイ (light ver.)", "daisuke horita", 0],
+    [25, "スーピリア!", "daisuke horita", 0],
+    [26, "スーピリア! (light ver.)", "daisuke horita", 0],
+    [27, "みんなのうた", "daisuke horita", 0],
+    [28, "みんなのうた (light ver.)", "daisuke horita", 0],
+    [29, "放課後", "daisuke horita", 0],
+    [30, "放課後 (light ver.)", "daisuke horita", 0],
+    [31, "Fly Connection (light ver.)", "daisuke horita", 0],
+]
+links = ["https://musicbrainz.org/release/a54bebec-629a-41a6-a952-a2864c0e2bd2", "https://vgmdb.net/album/145921"]
+
+[c803c467c14a069ae503f39da6795125]
+catalognumber = "PCCG-02431"
+date = "2025-03-26"
+album = "「空色ユーティリティ」オリジナル・サウンドトラック Disc 2"
+tracks = [
+    [1, "空色の気持ち", "daisuke horita", 0],
+    [2, "空色の想い出", "daisuke horita", 0],
+    [3, "ナイショのはなし", "daisuke horita", 0],
+    [4, "伝えたい言葉", "daisuke horita", 0],
+    [5, "キラキラな時間", "daisuke horita", 0],
+    [6, "キラキラな時間 (light ver.)", "daisuke horita", 0],
+    [7, "パルファム", "daisuke horita", 0],
+    [8, "オードトワレ", "daisuke horita", 0],
+    [9, "アリアリアリ", "daisuke horita", 0],
+    [10, "ぐるぐるぐる", "daisuke horita", 0],
+    [11, "バトルクライ", "daisuke horita", 0],
+    [12, "マッスルプライド", "daisuke horita", 0],
+    [13, "エンプレスプライド", "daisuke horita", 0],
+    [14, "子猫ちゃんお先にどうぞ", "daisuke horita", 0],
+    [15, "ボルケーノガール", "daisuke horita", 0],
+    [16, "ボルケーノソウル", "daisuke horita", 0],
+    [17, "ファイナルミッション～希望をのせて～", "daisuke horita", 0],
+    [18, "Zubatto☆ショット 首ったけ!!!", "高橋洋樹", 0],
+    [19, "練習しよう!", "daisuke horita", 0],
+    [20, "練習しよう! (light ver.)", "daisuke horita", 0],
+    [21, "アルバトロス", "daisuke horita", 0],
+    [22, "アルバトロス (light ver.)", "daisuke horita", 0],
+    [23, "私たちのゴルフ", "daisuke horita", 0],
+    [24, "私たちのゴルフ (light ver.)", "daisuke horita", 0],
+    [25, "エラーです", "daisuke horita", 0],
+    [26, "フワフワフワ", "daisuke horita", 0],
+    [27, "ファイトコール", "daisuke horita", 0],
+    [28, "ファイトスピリット", "daisuke horita", 0],
+    [29, "追い風", "daisuke horita", 0],
+    [30, "Fly Connection", "HAM", 0],
+    [31, "群青 Love theory (special ver.)", "HAM", 0],
+]
+links = ["https://musicbrainz.org/release/a54bebec-629a-41a6-a952-a2864c0e2bd2", "https://vgmdb.net/album/145921"]
+
+[cb590cc3961ecc5d2b2accbcc2a1640a]
+catalognumber = "PCXP-51181-2"
+date = "2025-03-26"
+album = "空色ユーティリティ Blu-ray 第1巻 特典CD"
+tracks = [
+    [1, "スペシャルドラマ「スペシャルなサプライズ」", "HAM", 0],
+    [2, "First Step 美波ver.", "青羽美波(CV:高木美佑)", 0],
+    [3, "Diary 美波ver.", "青羽美波(CV:高木美佑)", 0],
+    [4, "群青 Love theory (special ver.) 美波ver.", "青羽美波(CV:高木美佑)", 0],
+    [5, "Fly Connection 美波ver.", "青羽美波(CV:高木美佑)", 0],
+]
+links = ["https://musicbrainz.org/release/a6ac8443-6740-4c61-993f-4b823af9d85d"]
+
+[c61c021a6fd5e59874a6aa478470966f]
+catalognumber = "PCXP-51182-2"
+date = "2025-04-23"
+album = "空色ユーティリティ Blu-ray 第2巻 特典CD"
+tracks = [
+    [1, "スペシャルドラマ「スペシャルな休日」", "HAM", 0],
+    [2, "First Step 遥ver.", "茜遥(CV:天海由梨奈)", 0],
+    [3, "Diary 遥ver.", "茜遥(CV:天海由梨奈)", 0],
+    [4, "群青 Love theory (special ver.) 遥ver.", "茜遥(CV:天海由梨奈)", 0],
+    [5, "Fly Connection 遥ver.", "茜遥(CV:天海由梨奈)", 0],
+]
+links = ["https://musicbrainz.org/release/bcd62e7e-1a71-43a0-8bfd-a060068637b6"]
+
+[93c29a536dfc02501f5b55892282d50e]
+catalognumber = "PCXP-51183-2"
+date = "2025-05-28"
+album = "空色ユーティリティ Blu-ray 第3巻 特典CD"
+tracks = [
+    [1, "スペシャルドラマ「スペシャルなお泊り会」", "HAM", 0],
+    [2, "First Step 彩花ver.", "星美彩花(CV:後藤彩佐)", 0],
+    [3, "Diary 彩花ver.", "星美彩花(CV:後藤彩佐)", 0],
+    [4, "群青Love theory (special ver.) 彩花ver.", "星美彩花(CV:後藤彩佐)", 0],
+    [5, "Fly Connection 彩花ver.", "星美彩花(CV:後藤彩佐)", 0],
+]
+links = ["https://musicbrainz.org/release/b40be797-0622-46d2-ba86-6338e0531f58"]
