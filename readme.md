@@ -2,23 +2,29 @@
   <img width="120" src="https://raw.githubusercontent.com/honoka-ishikawa-9/orisu/main/docs/readme_images/orisu.png" alt="orisu">
 </p>
 
-
-<h1 align="center">Ongaku-Metadata</h1>
-
-<p align="center">
-  <a href="https://github.com/honoka-ishikawa-9/orisu/releases/latest">
-    <img src="https://img.shields.io/badge/Main_Project-Orisu-blue?style=for-the-badge" alt="Main Project">
-  </a>
-  <img src="https://img.shields.io/badge/Format-TOML-green?style=for-the-badge" alt="Format">
-</p>
-
+<h1 align="center">Orisu-Metadata</h1>
 
 <p align="center">
   <b>Orisu (Ongaku-Risu)</b> 的社区共建主题元数据仓库。<br>
   围绕你喜欢的任何主题（动漫、Galgame、Vocaloid、同人音乐等）创建专辑清单。
 </p>
 
+<p align="center">
+  <a href="https://github.com/honoka-ishikawa-9/orisu/releases/latest">
+    <img src="https://img.shields.io/badge/Main_Project-Orisu-blue?style=for-the-badge" alt="Main Project">
+  </a>
+  <img src="https://img.shields.io/badge/Format-TOML-green?style=for-the-badge" alt="Format">
+  <img src="https://img.shields.io/badge/LICENSE-Unlicense-red.svg?style=for-the-badge" alt="License">
+</p>
+
+
 ---
+
+## 规则
+
+> [!IMPORTANT]
+> 1. 上传至 `metadata_file` 文件夹，不创建子文件夹
+> 1. 上传的主题文件没有音轨标记信息。
 
 ## 🌟 关于本仓库
 
@@ -56,39 +62,9 @@
 * `かみちゅ！ [神是中学生] [Kamichu!].toml`
 * `ZUN [上海アリス幻楽団].toml`
 
-### 2. 文件格式 (TOML)
-元数据文件统一使用 **TOML** 格式。你无需手动编写，可以使用主程序中的 `workbench.exe`（支持从 MusicBrainz, VGMdb, VocaDB, 网易云音乐, QQ音乐等平台一键抓取并生成）。
-
-如果你想手动编辑，格式如下：
-```toml
-# 键名为专辑信息的哈希值
-[0a5b2bf30d81f7b52ea27c9b7ef57c0a]
-catalognumber = "VGR-2"
-date = "2005-08-24"
-album = "アイスキャンディー / MAKO"
-# 歌曲格式：[音轨号, 标题, 艺术家, 标记]
-# 标记状态：0 = 未知, 1 = 已听, 2 = 喜欢
-tracks = [
-    [1, "アイスキャンディー", "MAKO", 0],
-    [2, "あいコトバ", "MAKO", 0],
-]
-links = ["https://musicbrainz.org/release/242a4cdc...", "https://vgmdb.net/album/61120"]
-```
-
-### 3. ⚠️ 严禁上传音频文件
-**请勿将任何音频文件（`.mp3`, `.flac`, `.zip` 等）上传至本仓库。**
-本仓库**仅**存放 `.toml` 元数据（如同“图纸”）。用户会使用 Orisu 客户端将这些图纸与他们自己本地的音频库进行匹配。
 
 ---
 
-## 🛠️ 与 Orisu 的配合流程
-
-1. **获取主题：** 从本仓库下载你感兴趣的 `.toml` 文件。
-2. **导入 Orisu：** 将其放入本地 `ongaku-metadata` 目录中。
-3. **匹配资源：** Orisu 会自动扫描你的 `ongaku-resource` 目录，并严格按规范命名（`[catalognumber] [date] album [trackcounts]`）查找文件。**上架音频只是移动文件，保证不会对你的音频文件进行任何编辑。**
-4. **听歌与标记：** 在软件中听歌，标记喜欢/已听，并导出你喜欢的歌曲。
-
----
 
 ## 📜 社区维护守则
 
