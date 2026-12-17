@@ -1,0 +1,74 @@
+# =============================================================================
+# No Comment
+# =============================================================================
+
+
+[249c1cc763bf07376921e93a4481b464]
+catalognumber = "AVCD-16490"
+date = "2014-12-03"
+album = "ふれあうだけで ～Always with you～/IT'S THE RIGHT TIME / 三浦大知"
+tracks = [
+    [1, "ふれあうだけで 〜Always with you〜", "三浦大知", 0],
+    [2, "IT’S THE RIGHT TIME", "三浦大知", 0],
+    [3, "Bring It Down", "三浦大知", 0],
+]
+links = ["https://musicbrainz.org/release/994d314b-0ffd-488b-8b1b-27b9831543ea", "https://vgmdb.net/album/51268"]
+
+[528651ca7f9fd09a1a7b04c1788d71a3]
+catalognumber = "VPCG-84988"
+date = "2014-12-24"
+album = "寄生獣 セイの格率 オリジナル・サウンドトラック"
+tracks = [
+    [1, "I AM", "Ken Arai", 0],
+    [2, "BLISS", "Ken Arai", 0],
+    [3, "HYPNOTIK", "Ken Arai", 0],
+    [4, "GALAXY", "Ken Arai", 0],
+    [5, "LUNA", "Ken Arai", 0],
+    [6, "MY NAME IS MIGI", "Ken Arai", 0],
+    [7, "JUSTICE", "Ken Arai", 0],
+    [8, "CREAM SODA", "Ken Arai", 0],
+    [9, "HUMAN", "Ken Arai", 0],
+    [10, "COMPLEX", "Ken Arai", 0],
+    [11, "NEXT TO YOU", "Ken Arai", 0],
+    [12, "KILL THE PUPPETS", "Ken Arai", 0],
+    [13, "PRIDE AND JOY", "Ken Arai", 0],
+    [14, "THE TRUTH", "Ken Arai", 0],
+    [15, "LESSON1", "Ken Arai", 0],
+    [16, "BLACK NAIL", "Ken Arai", 0],
+    [17, "LIVES", "Ken Arai", 0],
+    [18, "ROMANESQUE", "Ken Arai", 0],
+    [19, "SOLITUDE", "Ken Arai", 0],
+]
+links = ["https://musicbrainz.org/release/46fc14c3-1fea-475c-b120-522665cd6eb3", "https://vgmdb.net/album/48700"]
+
+[ea1b5e3d53e9247d26420973f59b4eb2]
+catalognumber = "VPCC-82322"
+date = "2015-01-07"
+album = "Let Me Hear / Fear, and Loathing in Las Vegas"
+tracks = [
+    [1, "Let Me Hear", "Fear, and Loathing in Las Vegas", 0],
+    [2, "Sparkling Sky Laser", "Fear, and Loathing in Las Vegas", 0],
+    [3, "Abyss", "Fear, and Loathing in Las Vegas", 0],
+]
+links = ["https://musicbrainz.org/release/5add44a3-440f-4104-8a6a-5ed219812e91", "https://vgmdb.net/album/48347"]
+
+[5e5c4dae494e1208f8ba5215e81850c5]
+catalognumber = "VPCY-72955C"
+date = "2015-07-22"
+album = "寄生獣 セイの格率 特典オリジナルサウンドトラック"
+tracks = [
+    [1, "I AM -Piano Version-", "Ken Arai", 0],
+    [2, "BLISS -Rhodes Version-", "Ken Arai", 0],
+    [3, "SPEAK", "Ken Arai", 0],
+    [4, "LIZARD", "Ken Arai", 0],
+    [5, "BLEEP AGENT", "Ken Arai", 0],
+    [6, "ENEMY", "Ken Arai", 0],
+    [7, "NEXT TO YOU -Rhodes Version-", "Ken Arai", 0],
+    [8, "FULL MOON", "Ken Arai", 0],
+    [9, "PIVOT", "Ken Arai", 0],
+    [10, "CREEP", "Ken Arai", 0],
+    [11, "MOOGER", "Ken Arai", 0],
+    [12, "RESONANCE", "Ken Arai", 0],
+    [13, "FIRST CONTACT", "Ken Arai", 0],
+]
+links = ["https://musicbrainz.org/release/331542ea-df45-4d9a-9d91-091adb8a7a94", "https://vgmdb.net/album/53967"]

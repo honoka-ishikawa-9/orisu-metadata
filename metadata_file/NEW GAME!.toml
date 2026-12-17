@@ -1,0 +1,488 @@
+# =============================================================================
+# No Comment
+# =============================================================================
+
+
+[50108ddab08a3d77a453c626778b67f7]
+catalognumber = "MFCZ-1070"
+date = "2016-06-22"
+album = "TVアニメ「NEW GAME!」ドラマCD 1"
+tracks = [
+    [1, "闇に集いしものたち", "涼風青葉(CV:高田憂希)、八神コウ(CV:日笠陽子)、遠山りん(CV:茅野愛衣)、滝本ひふみ(CV:山口愛)、飯島ゆん(CV:竹尾歩美)、桜ねね(CV:朝日奈丸佳)、阿波根うみこ(CV:森永千才)、葉月しずく(CV:喜多村英梨)", 0],
+    [2, "ひふみの告白?", "涼風青葉(CV:高田憂希)、八神コウ(CV:日笠陽子)、遠山りん(CV:茅野愛衣)、滝本ひふみ(CV:山口愛)、飯島ゆん(CV:竹尾歩美)、桜ねね(CV:朝日奈丸佳)、阿波根うみこ(CV:森永千才)、葉月しずく(CV:喜多村英梨)", 0],
+    [3, "青葉とコンビニ", "涼風青葉(CV:高田憂希)、八神コウ(CV:日笠陽子)、遠山りん(CV:茅野愛衣)、滝本ひふみ(CV:山口愛)、飯島ゆん(CV:竹尾歩美)、桜ねね(CV:朝日奈丸佳)、阿波根うみこ(CV:森永千才)、葉月しずく(CV:喜多村英梨)", 0],
+    [4, "二人の朝", "涼風青葉(CV:高田憂希)、八神コウ(CV:日笠陽子)、遠山りん(CV:茅野愛衣)、滝本ひふみ(CV:山口愛)、飯島ゆん(CV:竹尾歩美)、桜ねね(CV:朝日奈丸佳)、阿波根うみこ(CV:森永千才)、葉月しずく(CV:喜多村英梨)", 0],
+    [5, "箱入りの娘たち", "涼風青葉(CV:高田憂希)、八神コウ(CV:日笠陽子)、遠山りん(CV:茅野愛衣)、滝本ひふみ(CV:山口愛)、飯島ゆん(CV:竹尾歩美)、桜ねね(CV:朝日奈丸佳)、阿波根うみこ(CV:森永千才)、葉月しずく(CV:喜多村英梨)", 0],
+    [6, "モーションアクター青葉", "涼風青葉(CV:高田憂希)、八神コウ(CV:日笠陽子)、遠山りん(CV:茅野愛衣)、滝本ひふみ(CV:山口愛)、飯島ゆん(CV:竹尾歩美)、桜ねね(CV:朝日奈丸佳)、阿波根うみこ(CV:森永千才)、葉月しずく(CV:喜多村英梨)", 0],
+]
+links = ["https://musicbrainz.org/release/81c79b45-39df-41d6-8f39-44241d4075c1", "https://vgmdb.net/album/59995"]
+
+[691140e80f083a89629c44011e1cf668]
+catalognumber = "ZMCZ-10785"
+date = "2016-07-27"
+album = "SAKURAスキップ / fourfolium"
+tracks = [
+    [1, "SAKURAスキップ", "fourfolium", 0],
+    [2, "Shake!", "fourfolium", 0],
+    [3, "SAKURAスキップ (instrumental)", "fourfolium", 0],
+    [4, "Shake! (instrumental)", "fourfolium", 0],
+]
+links = ["https://musicbrainz.org/release/087469c7-31c8-48d9-a3f4-57b3e12e6a44", "https://vgmdb.net/album/58626"]
+
+[35344c73b39c9ee6ee2782a29d538c2c]
+catalognumber = "ZMCZ-10786"
+date = "2016-07-27"
+album = "Now Loading!!!! / fourfolium"
+tracks = [
+    [1, "Now Loading!!!!", "fourfolium", 0],
+    [2, "ほっしーの!", "fourfolium", 0],
+    [3, "Now Loading!!!! (instrumental)", "fourfolium", 0],
+    [4, "ほっしーの! (instrumental)", "fourfolium", 0],
+]
+links = ["https://musicbrainz.org/release/4d5d9435-fe5c-4be2-b43c-cdd4df4f046a", "https://vgmdb.net/album/58627"]
+
+[c53033580f112f5848e1f38bdade408a]
+catalognumber = "TGCS-9462"
+date = "2016-09-28"
+album = "NEW GAME! キャラクターソングCD Lv.1 / 涼風青葉(CV:高田憂希)"
+tracks = [
+    [1, "春色Runway", "涼風青葉(CV:高田憂希)", 0],
+    [2, "春色Runway (Instrumental)", "涼風青葉(CV:高田憂希)", 0],
+]
+links = ["https://musicbrainz.org/release/37ca8202-aaad-43c9-a5a3-afdc2fd58a63", "https://vgmdb.net/album/60040"]
+
+[6110340115eb8807053f5bcda9f16265]
+catalognumber = "MFCZ-1071"
+date = "2016-09-28"
+album = "TVアニメ「NEW GAME!」ドラマCD 2"
+tracks = [
+    [1, "Calling", "高田憂希", 0],
+    [2, "はじめての名刺交換", "高田憂希", 0],
+    [3, "出るまで回せ!", "高田憂希", 0],
+    [4, "お洋服を買いに", "高田憂希", 0],
+    [5, "業界であった怖い話", "高田憂希", 0],
+    [6, "もずくとみんな", "高田憂希", 0],
+]
+links = ["https://musicbrainz.org/release/68d3f76c-c85a-4cdc-9a48-f1372598b899", "https://vgmdb.net/album/60071"]
+
+[222a9408879fd704e94a4e10d228ed6f]
+catalognumber = "TGCS-9464"
+date = "2016-10-26"
+album = "NEW GAME! キャラクターソングCD Lv.2 / 滝本ひふみ(CV:山口愛)"
+tracks = [
+    [1, "そうじろうのうた", "滝本ひふみ(CV:山口愛)", 0],
+    [2, "そうじろうのうた (Instrumental)", "滝本ひふみ(CV:山口愛)", 0],
+]
+links = ["https://musicbrainz.org/release/a4a75e38-859c-460f-9ec8-eb05f3246b36", "https://vgmdb.net/album/60041"]
+
+[8268ccd21057714dbb5dc9be0f43bd0c]
+catalognumber = "TKFW-00005"
+date = "2016-11-25"
+album = "TVアニメ「NEW GAME!」ドラマCD特別版 「疾走!ゾンビハウス」"
+tracks = [
+    [1, "疾走!ゾンビハウス", "", 0],
+]
+links = ["https://vgmdb.net/album/68834"]
+
+[180ca3e8a8472a42f42b6e60cb92c490]
+catalognumber = "TGCS-9466"
+date = "2016-11-25"
+album = "NEW GAME! キャラクターソングCD Lv.3 / 八神コウ(CV:日笠陽子)×遠山りん(CV:茅野愛衣)"
+tracks = [
+    [1, "Little Bitter Duet", "八神コウ(CV:日笠陽子)×遠山りん(CV:茅野愛衣)", 0],
+    [2, "Little Bitter Duet (Instrumental)", "八神コウ(CV:日笠陽子)×遠山りん(CV:茅野愛衣)", 0],
+]
+links = ["https://musicbrainz.org/release/3743651a-df2d-4a6f-b656-f5b22d7d1c28", "https://vgmdb.net/album/60042"]
+
+[aca5c8332e22efdcdddfd2267405378e]
+catalognumber = "MFCZ-1072"
+date = "2016-11-25"
+album = "TVアニメ「NEW GAME!」ドラマCD 3"
+tracks = [
+    [1, "青葉とお弁当屋さん", "涼風青葉(CV:高田憂希)、八神コウ(CV:日笠陽子)、遠山りん(CV:茅野愛衣)、滝本ひふみ(CV:山口愛)、飯島ゆん(CV:竹尾歩美)、桜ねね(CV:朝日奈丸佳)、阿波根うみこ(CV:森永千才)、葉月しずく(CV:喜多村英梨)", 0],
+    [2, "真夜中のコウ", "涼風青葉(CV:高田憂希)、八神コウ(CV:日笠陽子)、遠山りん(CV:茅野愛衣)、滝本ひふみ(CV:山口愛)、飯島ゆん(CV:竹尾歩美)、桜ねね(CV:朝日奈丸佳)、阿波根うみこ(CV:森永千才)、葉月しずく(CV:喜多村英梨)", 0],
+    [3, "イーグルキャンプ！", "涼風青葉(CV:高田憂希)、八神コウ(CV:日笠陽子)、遠山りん(CV:茅野愛衣)、滝本ひふみ(CV:山口愛)、飯島ゆん(CV:竹尾歩美)、桜ねね(CV:朝日奈丸佳)、阿波根うみこ(CV:森永千才)、葉月しずく(CV:喜多村英梨)", 0],
+    [4, "二人のおおみそか", "涼風青葉(CV:高田憂希)、八神コウ(CV:日笠陽子)、遠山りん(CV:茅野愛衣)、滝本ひふみ(CV:山口愛)、飯島ゆん(CV:竹尾歩美)、桜ねね(CV:朝日奈丸佳)、阿波根うみこ(CV:森永千才)、葉月しずく(CV:喜多村英梨)", 0],
+    [5, "機種変しよう！", "涼風青葉(CV:高田憂希)、八神コウ(CV:日笠陽子)、遠山りん(CV:茅野愛衣)、滝本ひふみ(CV:山口愛)、飯島ゆん(CV:竹尾歩美)、桜ねね(CV:朝日奈丸佳)、阿波根うみこ(CV:森永千才)、葉月しずく(CV:喜多村英梨)", 0],
+    [6, "イーグルジャンプのホワイトデー", "涼風青葉(CV:高田憂希)、八神コウ(CV:日笠陽子)、遠山りん(CV:茅野愛衣)、滝本ひふみ(CV:山口愛)、飯島ゆん(CV:竹尾歩美)、桜ねね(CV:朝日奈丸佳)、阿波根うみこ(CV:森永千才)、葉月しずく(CV:喜多村英梨)", 0],
+]
+links = ["https://musicbrainz.org/release/4a90afe1-305a-4778-8a7e-10ee7310c2ba", "https://vgmdb.net/album/60072"]
+
+[4b46110d48199e54a654125ab4ec4f19]
+catalognumber = "TGCS-9468"
+date = "2016-12-21"
+album = "NEW GAME! キャラクターソングCD Lv.4 / 篠田はじめ(CV:戸田めぐみ)×桜ねね(CV:朝日奈丸佳)"
+tracks = [
+    [1, "ミラクル☆マジカル☆ムーンレンジャー", "篠田はじめ(CV:戸田めぐみ)×桜ねね(CV:朝日奈丸佳)", 0],
+    [2, "ミラクル☆マジカル☆ムーンレンジャー (Instrumental)", "篠田はじめ(CV:戸田めぐみ)×桜ねね(CV:朝日奈丸佳)", 0],
+]
+links = ["https://musicbrainz.org/release/669d9baf-ba1a-41d1-a777-e1053e886452", "https://vgmdb.net/album/60044"]
+
+[8881ff35795aabf58974c5665efd503a]
+catalognumber = "TGCS-9470"
+date = "2017-01-25"
+album = "NEW GAME! キャラクターソングCD Lv.5 / 飯島ゆん(CV:竹尾歩美)"
+tracks = [
+    [1, "Sweet Everyday", "飯島ゆん(CV:竹尾歩美)", 0],
+    [2, "Sweet Everyday (Instrumental)", "飯島ゆん(CV:竹尾歩美)", 0],
+]
+links = ["https://musicbrainz.org/release/01135c9c-508b-41da-b473-4a149d7ddc06", "https://vgmdb.net/album/60045"]
+
+[af7949355738af8dd1846495213709eb]
+catalognumber = "FPBD-0409"
+date = "2017-01-26"
+album = "NEW GAME! -THE CHALLENGE STAGE!- オリジナルサウンドトラック"
+tracks = [
+    [1, "ググッとワーク☆彡 (Short Ver.)", "fourfolium", 0],
+    [2, "THE CHALLENGE STAGE!", "中島久雄", 0],
+    [3, "毎日、笑顔で頑張ります!", "中島久雄", 0],
+    [4, "ちょっと休憩...したいかも?", "中島久雄", 0],
+    [5, "今日もお疲れ様でした!", "中島久雄", 0],
+    [6, "Theme for KO YAGAMI", "中島久雄", 0],
+    [7, "Theme for RIN TOYAMA", "中島久雄", 0],
+    [8, "Theme for SHIZUKU HADUKI", "中島久雄", 0],
+    [9, "Theme for HIFUMI TAKIMOTO", "中島久雄", 0],
+    [10, "Theme for HAZIME SHINODA", "中島久雄", 0],
+    [11, "Theme for YUN IIZIMA", "中島久雄", 0],
+    [12, "Theme for UMIKO AHAGON", "中島久雄", 0],
+    [13, "Theme for NENE SAKURA", "中島久雄", 0],
+    [14, "Theme for AOBA SUZUKAZE", "中島久雄", 0],
+    [15, "まっしろな風景", "中島久雄", 0],
+    [16, "青い空と蒼い海", "中島久雄", 0],
+    [17, "お散歩日和♪", "中島久雄", 0],
+    [18, "お仕事って大変です!", "中島久雄", 0],
+    [19, "お仕事も楽しいです!", "中島久雄", 0],
+    [20, "お仕事、とっても順調です!", "中島久雄", 0],
+    [21, "ゆかいな二人", "中島久雄", 0],
+    [22, "心の音色", "中島久雄", 0],
+    [23, "ウキウキステップ", "中島久雄", 0],
+    [24, "若葉の通り道", "中島久雄", 0],
+    [25, "振り向くとそこには...?", "中島久雄", 0],
+    [26, "THE CHALLENGE STAGE! ～ピアノバージョン～", "中島久雄", 0],
+    [27, "向上上々ハイジャンプ↑↑↑↑ (Short Ver.)", "fourfolium", 0],
+]
+links = ["https://musicbrainz.org/release/e333609f-4df1-4bf8-af8e-e483a15015ec", "https://vgmdb.net/album/60453"]
+
+[13748f522267d3a4f36a48b2bec9bd57]
+catalognumber = "ZMCZ-10927"
+date = "2017-02-08"
+album = "Now Singing♪♪♪♪ / fourfolium"
+tracks = [
+    [1, "ググッとワーク☆彡", "fourfolium", 0],
+    [2, "向上上々ハイジャンプ↑↑↑↑", "fourfolium", 0],
+    [3, "CONTINUE...?", "涼風青葉(CV:高田憂希)", 0],
+    [4, "ワタシConnect*", "滝本ひふみ(CV:山口 愛)", 0],
+    [5, "It's OK!!", "篠田はじめ(CV:戸田めぐみ)", 0],
+    [6, "あめのちほしぞら", "飯島ゆん(CV:竹尾歩美)", 0],
+]
+links = ["https://musicbrainz.org/release/609f8c7e-689e-4ce6-88c3-f877a12f0136", "https://vgmdb.net/album/62836"]
+
+[5460318a2258e22b69c4752337e791bc]
+catalognumber = "TGCS-9472"
+date = "2017-02-24"
+album = "NEW GAME! キャラクターソングCD Lv.6 / 阿波根うみこ(CV:森永千才)"
+tracks = [
+    [1, "いとしかなし月日よ", "阿波根うみこ(CV:森永千才)", 0],
+    [2, "いとしかなし月日よ (Instrumental)", "阿波根うみこ(CV:森永千才)", 0],
+]
+links = ["https://musicbrainz.org/release/f84fb577-e6ed-4c14-af45-4e5777723fa2", "https://vgmdb.net/album/60046"]
+
+[4706ab6835e6bb8501bc72a3f799ad88]
+catalognumber = "ZMCZ-11295"
+date = "2017-07-26"
+album = "STEP by STEP UP↑↑↑↑ / fourfolium"
+tracks = [
+    [1, "STEP by STEP UP↑↑↑↑", "fourfolium", 0],
+    [2, "ススメRunner!!", "fourfolium", 0],
+    [3, "STEP by STEP UP↑↑↑↑ (instrumental)", "fourfolium", 0],
+    [4, "ススメRunner!! (instrumental)", "fourfolium", 0],
+]
+links = ["https://musicbrainz.org/release/a7092e3a-5716-402e-8c45-d3287c8f4a5d", "https://vgmdb.net/album/68225"]
+
+[082f5d7488b0783f94694c0863f60f4c]
+catalognumber = "ZMCZ-11296"
+date = "2017-07-26"
+album = "JUMPin' JUMP UP!!!! / fourfolium"
+tracks = [
+    [1, "JUMPin' JUMP UP!!!!", "fourfolium", 0],
+    [2, "ユメイロコンパス", "fourfolium", 0],
+    [3, "JUMPin' JUMP UP!!!! (instrumental)", "fourfolium", 0],
+    [4, "ユメイロコンパス (instrumental)", "fourfolium", 0],
+]
+links = ["https://musicbrainz.org/release/e791c7b9-ea95-4dc3-91cc-b980e5cdd31f", "https://vgmdb.net/album/68226"]
+
+[f88f8c2769eaa9914f38059871f77014]
+catalognumber = "ZMCZ-11301"
+date = "2017-08-23"
+album = "TVアニメ「NEW GAME!!」キャラクターソングCDシリーズ VOCAL STAGE 1"
+tracks = [
+    [1, "Rainbow Days!!", "涼風青葉(CV:高田憂希)", 0],
+    [2, "Blindly Sky", "八神コウ(CV:日笠陽子)", 0],
+    [3, "Green Leaves", "涼風青葉(CV:高田憂希)", 0],
+    [4, "Rainbow Days!!(instrumental)", "涼風青葉(CV:高田憂希) & 八神コウ(CV:日笠陽子)", 0],
+    [5, "Blindly Sky(instrumental)", "涼風青葉(CV:高田憂希) & 八神コウ(CV:日笠陽子)", 0],
+    [6, "Green Leaves(instrumental)", "涼風青葉(CV:高田憂希) & 八神コウ(CV:日笠陽子)", 0],
+]
+links = ["https://musicbrainz.org/release/23c5e40c-4639-4fc9-b288-0afcd2c32eb9", "https://vgmdb.net/album/68221"]
+
+[a3d81e45cbbb66d13164eef255c27e8c]
+catalognumber = "ZMCZ-11302"
+date = "2017-08-23"
+album = "TVアニメ「NEW GAME!!」キャラクターソングCDシリーズ VOCAL STAGE 2"
+tracks = [
+    [1, "こころメッセージ", "滝本ひふみ(CV:山口愛)", 0],
+    [2, "ふたり空", "遠山りん(CV:茅野愛衣)", 0],
+    [3, "こころメッセージ(instrumental)", "滝本ひふみ(CV:山口愛) & 遠山りん(CV:茅野愛衣)", 0],
+    [4, "ふたり空(instrumental)", "滝本ひふみ(CV:山口愛) & 遠山りん(CV:茅野愛衣)", 0],
+]
+links = ["https://musicbrainz.org/release/85c31809-8734-40ad-a408-a57feb212633", "https://vgmdb.net/album/68222"]
+
+[09e65eaa90cb014c92e56e052f632b23]
+catalognumber = "ZMCZ-11303"
+date = "2017-09-27"
+album = "TVアニメ「NEW GAME!!」キャラクターソングCDシリーズ VOCAL STAGE 3"
+tracks = [
+    [1, "CLEAR!", "篠田はじめ(CV:戸田めぐみ)", 0],
+    [2, "BUG! BUG! SURVIVAL!", "桜ねね(CV:朝日奈丸佳) & 阿波根うみこ(CV:森永千才)", 0],
+    [3, "CLEAR!(instrumental)", "篠田はじめ(CV:戸田めぐみ)", 0],
+    [4, "BUG! BUG! SURVIVAL!(instrumental)", "桜ねね(CV:朝日奈丸佳) & 阿波根うみこ(CV:森永千才)", 0],
+]
+links = ["https://musicbrainz.org/release/91232642-b302-44e8-9edf-19d4e9f3cad5", "https://vgmdb.net/album/68223"]
+
+[facd5130b76b9d9ee20bdd7d563bb380]
+catalognumber = "ZMCZ-11304"
+date = "2017-09-27"
+album = "TVアニメ「NEW GAME!!」キャラクターソングCDシリーズ VOCAL STAGE 4"
+tracks = [
+    [1, "Piece of Peace", "飯島ゆん(CV.竹尾歩美)", 0],
+    [2, "YOU-TOPIA!", "葉月しずく(CV.喜多村英梨)", 0],
+    [3, "Piece of Peace (instrumental)", "飯島ゆん(CV.竹尾歩美)", 0],
+    [4, "YOU-TOPIA! (instrumental)", "葉月しずく(CV.喜多村英梨)", 0],
+]
+links = ["https://musicbrainz.org/release/d38d3737-7c95-4372-a79b-4192ca607629", "https://vgmdb.net/album/68224"]
+
+[f002168834fa74ce1982c683e1aa815a]
+catalognumber = "TGCS-10178"
+date = "2017-09-27"
+album = "NEW GAME!! キャラクターソングCD Rank.1 / 涼風青葉(CV:高田憂希)"
+tracks = [
+    [1, "イッチョクセン!", "涼風青葉", 0],
+    [2, "イッチョクセン! (instrumental)", "涼風青葉", 0],
+    [3, "STEP by STEP UP↑↑↑↑", "涼風青葉", 0],
+    [4, "JUMPin' JUMP UP!!!!", "涼風青葉", 0],
+    [5, "ユメイロコンパス", "涼風青葉", 0],
+]
+links = ["https://musicbrainz.org/release/111de671-cac2-4580-9469-20171728f9e3", "https://vgmdb.net/album/69033"]
+
+[15d3387d1c4ba1088c1adb0879816ae7]
+catalognumber = "ZMCZ-11624"
+date = "2017-10-25"
+album = "TVアニメ「NEW GAME!」&「NEW GAME!!」オリジナルサウンドトラック EXTRA STAGE Original Soundtrack"
+tracks = [
+    [1, "春の訪れ", "百石元", 0],
+    [2, "ただの大学生です!", "百石元", 0],
+    [3, "やらかした!?", "百石元", 0],
+    [4, "今日もがんばろう", "百石元", 0],
+    [5, "幼なじみ", "百石元", 0],
+    [6, "緊張の瞬間……", "百石元", 0],
+    [7, "勘違い?", "百石元", 0],
+    [8, "ドタバタドタバタ", "百石元", 0],
+    [9, "大変だ!", "百石元", 0],
+    [10, "エアコン戦争", "百石元", 0],
+    [11, "言い争い", "百石元", 0],
+    [12, "肩の力を抜いて", "百石元", 0],
+    [13, "ガールズトーク", "百石元", 0],
+    [14, "仕事中です!", "百石元", 0],
+    [15, "信頼", "百石元", 0],
+    [16, "大人同士の……?", "百石元", 0],
+    [17, "戸惑う日も", "百石元", 0],
+    [18, "やる気出てきた!", "百石元", 0],
+    [19, "作戦遂行!", "百石元", 0],
+    [20, "走る走る", "百石元", 0],
+    [21, "仲直り", "百石元", 0],
+    [22, "バトル、スタート!", "百石元", 0],
+    [23, "優しい笑顔", "百石元", 0],
+    [24, "反省してます", "百石元", 0],
+    [25, "成長", "百石元", 0],
+    [26, "悪巧み?", "百石元", 0],
+    [27, "袋のネズミ", "百石元", 0],
+    [28, "羨ましい……", "百石元", 0],
+    [29, "ちょっと寂しいかも", "百石元", 0],
+    [30, "憧れの存在", "百石元", 0],
+    [31, "ムーンレンジャー、登場!", "百石元", 0],
+    [32, "『フェアリーズストーリー』戦闘中", "百石元", 0],
+    [33, "信号戦隊シグナルスリーのテーマ", "百石元", 0],
+    [34, "膝枕とプロポーズ?", "百石元", 0],
+    [35, "『フェアリーズストーリー』オープニング", "百石元", 0],
+    [36, "仲間がいるから", "百石元", 0],
+    [37, "小悪魔青葉", "百石元", 0],
+    [38, "きらら警察24時", "百石元", 0],
+    [39, "スキーに来ました!", "百石元", 0],
+]
+links = ["https://musicbrainz.org/release/2028e567-b561-4d55-b3b1-d8f2d0162385", "https://vgmdb.net/album/69040"]
+
+[6417c4f5f684d67fe1e0e04e745caa4f]
+catalognumber = "ZMCZ-11624"
+date = "2017-10-25"
+album = "TVアニメ「NEW GAME!」&「NEW GAME!!」オリジナルサウンドトラック EXTRA STAGE Original Soundtrack, Vocal"
+tracks = [
+    [1, "2年目の春", "百石元", 0],
+    [2, "ブレない毎日", "百石元", 0],
+    [3, "二面性……?", "百石元", 0],
+    [4, "真面目に働いてください", "百石元", 0],
+    [5, "一生懸命!", "百石元", 0],
+    [6, "まだまだやけど……", "百石元", 0],
+    [7, "絶対負けない", "百石元", 0],
+    [8, "しっかり者", "百石元", 0],
+    [9, "日常", "百石元", 0],
+    [10, "凸凹コンビ!?", "百石元", 0],
+    [11, "一緒に考えれば", "百石元", 0],
+    [12, "会議前", "百石元", 0],
+    [13, "気合入れるぞ!", "百石元", 0],
+    [14, "今までありがとう", "百石元", 0],
+    [15, "お世話になりました!", "百石元", 0],
+    [16, "ドキドキします……", "百石元", 0],
+    [17, "静かな緊張感", "百石元", 0],
+    [18, "すれ違い", "百石元", 0],
+    [19, "悔しい……", "百石元", 0],
+    [20, "ポジティブに行こう!", "百石元", 0],
+    [21, "隣にはいつも", "百石元", 0],
+    [22, "厳しい現実", "百石元", 0],
+    [23, "ライバル心", "百石元", 0],
+    [24, "新たな絆", "百石元", 0],
+    [25, "大切な人", "百石元", 0],
+    [26, "『PECO』オープニング", "百石元", 0],
+    [27, "『PECO』ステージBGM", "百石元", 0],
+    [28, "『PECO』クマ喰い族の儀式", "百石元", 0],
+    [29, "『PECO』ラスボス登場", "百石元", 0],
+    [30, "『PECO』ゲームオーバー", "百石元", 0],
+    [31, "インセクトファイブのテーマ", "百石元", 0],
+    [32, "紅葉のゲーム", "百石元", 0],
+    [33, "NENE QUEST", "百石元", 0],
+    [34, "ミラクル☆マジカル☆ムーンレンジャー -Special Edition.-", "ムーンレンジャー(CV:山村響)&ムーンレンジャー(CV:藤田咲)", 0],
+]
+links = ["https://musicbrainz.org/release/2028e567-b561-4d55-b3b1-d8f2d0162385", "https://vgmdb.net/album/69040"]
+
+[43763361704e4dcdde743fce4d6380f8]
+catalognumber = "TGCS-10180"
+date = "2017-10-25"
+album = "NEW GAME!! キャラクターソングCD Rank.2 / 滝本ひふみ(CV:山口愛)"
+tracks = [
+    [1, "small smile", "滝本ひふみ", 0],
+    [2, "small smile (Instrumental)", "滝本ひふみ", 0],
+    [3, "STEP by STEP UP↑↑↑↑", "滝本ひふみ", 0],
+    [4, "JUMPin' JUMP UP!!!!", "滝本ひふみ", 0],
+    [5, "Yumeiro Compass", "滝本ひふみ", 0],
+]
+links = ["https://musicbrainz.org/release/9853d744-6467-4e4a-ac13-892f2835ba75", "https://vgmdb.net/album/69034"]
+
+[a86389faf26a74c0a1894137b4ef32d4]
+catalognumber = "TGCS-10182"
+date = "2017-11-29"
+album = "NEW GAME!! キャラクターソングCD Rank.3 / 篠田はじめ(CV:戸田めぐみ)"
+tracks = [
+    [1, "Lv UP DAYS", "篠田はじめ", 0],
+    [2, "Lv UP DAYS (instrumental)", "篠田はじめ", 0],
+    [3, "STEP by STEP UP↑↑↑↑", "篠田はじめ", 0],
+    [4, "JUMPin' JUMP UP!!!!", "篠田はじめ", 0],
+    [5, "ユメイロコンパス", "篠田はじめ", 0],
+]
+links = ["https://musicbrainz.org/release/16912124-fb88-4bf0-ae91-b706b6960d08", "https://vgmdb.net/album/69035"]
+
+[7d593053bdb8d86b59cfa471ff19f86f]
+catalognumber = "MFCZ-1090"
+date = "2017-11-29"
+album = "TVアニメ「NEW GAME!!」ドラマCD 第1巻"
+tracks = [
+    [1, "君が私で私が君で", "", 0],
+    [2, "プログラム班のランチタイム", "", 0],
+    [3, "犬も食わない…?", "", 0],
+    [4, "ハッピーニューイヤー!", "", 0],
+    [5, "鍋奉行ゆん", "", 0],
+    [6, "よいこのお話・コウデレラ", "", 0],
+]
+links = ["https://vgmdb.net/album/71080"]
+
+[966fbf56022f8e2fb0c6f86b3b08eade]
+catalognumber = "TGCS-10184"
+date = "2017-12-22"
+album = "NEW GAME!! キャラクターソングCD Rank.4 / 飯島ゆん(CV:竹尾歩美)"
+tracks = [
+    [1, "Heart Restart", "飯島ゆん", 0],
+    [2, "Heart Restart (instrumental)", "飯島ゆん", 0],
+    [3, "STEP by STEP UP↑↑↑↑", "飯島ゆん", 0],
+    [4, "JUMPin' JUMP UP!!!!", "飯島ゆん", 0],
+    [5, "ユメイロコンパス", "飯島ゆん", 0],
+]
+links = ["https://musicbrainz.org/release/c4d80102-caf6-4484-9e90-68781cfa14b7", "https://vgmdb.net/album/69036"]
+
+[a69e43d455163a517413c74040faaa6b]
+catalognumber = "ZMCZ-11849"
+date = "2018-01-24"
+album = "TVアニメ「NEW GAME!!」キャラクターソングミニアルバム「SINGin' SING UP♪♪♪♪」"
+tracks = [
+    [1, "春色Runway", "涼風青葉(CV:高田憂希)", 0],
+    [2, "そうじろうのうた", "滝本ひふみ(CV:山口愛)", 0],
+    [3, "Little Bitter Duet", "八神コウ(CV:日笠陽子)×遠山りん(CV:茅野愛衣)", 0],
+    [4, "ミラクル☆マジカル☆ムーンレンジャー", "篠田はじめ(CV:戸田めぐみ)×桜ねね(CV:朝日奈丸佳)", 0],
+    [5, "Sweet Everyday", "飯島ゆん(CV:竹尾歩美)", 0],
+    [6, "いとしかなし月日よ", "阿波根うみこ(CV:森永千才)", 0],
+    [7, "カラフル☆フュージョン", "篠田はじめ(CV:戸田めぐみ)×飯島ゆん(CV:竹尾歩美)", 0],
+    [8, "Dreaming Stars", "涼風青葉(CV:高田憂希)×滝本ひふみ(CV:山口愛)", 0],
+]
+links = ["https://musicbrainz.org/release/236f4b18-220a-4756-b9d3-5bc3f91201b0", "https://vgmdb.net/album/71768"]
+
+[c4dca9a3219a83e862086bb6482aaf3e]
+catalognumber = "TGCS-10186"
+date = "2018-01-24"
+album = "NEW GAME!! キャラクターソングCD Rank.5 / 葉月しずく×もずく(CV:喜多村英梨)"
+tracks = [
+    [1, "KAWAII TEA TIME", "葉月しずく", 0],
+    [2, "KAWAII TEA TIME (instrumental)", "葉月しずく", 0],
+]
+links = ["https://musicbrainz.org/release/774a476e-acbb-46fe-b16c-253487b681ba", "https://vgmdb.net/album/69037"]
+
+[ca8b28c1dc021e370ca1134fe398eb4e]
+catalognumber = "MFCZ-1091"
+date = "2018-02-21"
+album = "TVアニメ「NEW GAME!!」ドラマCD 第2巻"
+tracks = [
+    [1, "イーグルジャンプのバレンタイン", "", 0],
+    [2, "これは大人の飲み会", "", 0],
+    [3, "今夜どこかの肉バルで", "", 0],
+    [4, "ねねとうみこの狂詩曲(ラプソディ)", "", 0],
+    [5, "ファースト・オブ・メイ", "", 0],
+    [6, "大江戸プリン捕物帳", "", 0],
+]
+links = ["https://vgmdb.net/album/71081"]
+
+[c0a10416c0db1a50d8e8d3ef269aa39c]
+catalognumber = "TGCS-10188"
+date = "2018-02-23"
+album = "NEW GAME!! キャラクターソングCD Rank.6 / 涼風青葉(CV:高田憂希)×八神コウ(CV:日笠陽子)"
+tracks = [
+    [1, "サヨナラ飛行機雲", "八神コウ × 涼風青葉", 0],
+    [2, "サヨナラ飛行機雲 (instrumental)", "八神コウ × 涼風青葉", 0],
+]
+links = ["https://musicbrainz.org/release/9d5fbc1c-e275-4ddd-b041-bbaf8d065658", "https://vgmdb.net/album/69038"]
+
+[7250c721f35c7dc8f6443de745c08e91]
+catalognumber = "MFCZ-1092"
+date = "2018-04-25"
+album = "TVアニメ「NEW GAME!!」ドラマCD 第3巻"
+tracks = [
+    [1, "懐疑は踊る", "高田憂希", 0],
+    [2, "望月紅葉の胸の内", "高田憂希", 0],
+    [3, "ミッドナイト・シスター", "高田憂希", 0],
+    [4, "コスプレイヤーズ・ジレンマ", "高田憂希", 0],
+    [5, "ベイビー・パニック", "高田憂希", 0],
+    [6, "荒鷲戦隊イーグルジャンプ 第39話『愛を呼び戻せ! 炸裂、友情パワー!』", "高田憂希", 0],
+]
+links = ["https://musicbrainz.org/release/998dc840-45f2-4af2-ac71-ab90aeb32950", "https://vgmdb.net/album/71082"]
+
+[2bb2690811822885f57bc69ff4aa7810]
+catalognumber = "TKFW-00009"
+date = "2018-04-25"
+album = "NEW GAME!! Drama CD Special Edition: After Recording ni Ikou!"
+tracks = []
+links = ["https://vgmdb.net/album/75391"]

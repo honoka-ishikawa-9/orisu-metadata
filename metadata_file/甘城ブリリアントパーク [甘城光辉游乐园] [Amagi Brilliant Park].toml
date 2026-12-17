@@ -1,0 +1,188 @@
+# =============================================================================
+# No Comment
+# =============================================================================
+
+
+[96452737dfb33ed764cf7fc2b8b02e16]
+catalognumber = "VTCL-35195"
+date = "2014-10-22"
+album = "エレメンタリオで会いましょう! / BRILLIANT4"
+tracks = [
+    [1, "エレメンタリオで会いましょう!", "BRILLIANT4", 0],
+    [2, "素晴ラシキFUN!TASY", "BRILLIANT4", 0],
+    [3, "エレメンタリオで会いましょう! (Instrumental)", "BRILLIANT4", 0],
+    [4, "素晴ラシキFUN!TASY (Instrumental)", "BRILLIANT4", 0],
+]
+links = ["https://musicbrainz.org/release/a25e9c91-0604-426a-a9db-ff24debd2622", "https://vgmdb.net/album/47753"]
+
+[2041e98953dddff2f9e03361f8f3909f]
+catalognumber = "VTCL-35194"
+date = "2014-10-22"
+album = "エクストラ・マジック・アワー / AKINO with bless4"
+tracks = [
+    [1, "エクストラ・マジック・アワー", "AKINO with bless4", 0],
+    [2, "Jet Coaster Ride", "AKINO with bless4", 0],
+    [3, "エクストラ・マジック・アワー (Instrumental)", "AKINO with bless4", 0],
+    [4, "Jet Coaster Ride (Instrumental)", "AKINO with bless4", 0],
+]
+links = ["https://musicbrainz.org/release/5d017924-bfb9-4f24-af8c-80807d58488d", "https://vgmdb.net/album/47437"]
+
+[6cc86022bc674a98faf766322007c65f]
+catalognumber = "VTCL-60384"
+date = "2014-11-19"
+album = "「甘城ブリリアントパーク」キャラクターソング集"
+tracks = [
+    [1, "+ユニバース", "BRILLIANT4", 0],
+    [2, "re;birth", "中城椎菜(千菅春香)", 0],
+    [3, "マージナルワンダーランド", "ラティファ・フルーランザ(藤井ゆきよ)", 0],
+    [4, "TriCKaRt HeARt", "千斗いすず(加隈亜衣)", 0],
+    [5, "ブリリアントヒーローズ!", "モッフル, マカロン, ティラミー(川澄綾子, 白石涼子, 野中藍)", 0],
+]
+links = ["https://musicbrainz.org/release/53fb7ee4-bc7a-48b4-ba4a-d4a2d5b1706a", "https://vgmdb.net/album/48310"]
+
+[8e4e6cbd6593b911c96131d4836e19c4]
+catalognumber = "VTZL-95"
+date = "2014-11-19"
+album = "「甘城ブリリアントパーク」キャラクターソング集 [初回限定盤] Disc 2 (DVD) [VTBY-111]"
+tracks = [
+    [1, "エレメンタリオで会いましょう! (MUSIC VIDEO)", "BRILLIANT4", 0],
+]
+links = ["https://musicbrainz.org/release/759346dd-5bdc-480d-87ea-745989c6091f", "https://vgmdb.net/album/48311"]
+
+[e75a026ccac1a361d8db0107e1275dd9]
+catalognumber = "VTZL-95"
+date = "2014-11-19"
+album = "「甘城ブリリアントパーク」キャラクターソング集 [初回限定盤] Disc 1 (CD) [VTCL-60384]"
+tracks = [
+    [1, "+ユニバース", "BRILLIANT4", 0],
+    [2, "re;birth", "中城椎菜(千菅春香)", 0],
+    [3, "マージナルワンダーランド", "ラティファ・フルーランザ(藤井ゆきよ)", 0],
+    [4, "TriCKaRt HeARt", "千斗いすず(加隈亜衣)", 0],
+    [5, "ブリリアントヒーローズ!", "モッフル, マカロン, ティラミー(川澄綾子, 白石涼子, 野中藍)", 0],
+]
+links = ["https://musicbrainz.org/release/759346dd-5bdc-480d-87ea-745989c6091f", "https://vgmdb.net/album/48311"]
+
+[c881f711b7363ea477141f820789a20a]
+catalognumber = "VTCL-60387"
+date = "2014-12-24"
+album = "TVアニメ「甘城ブリリアントパーク」ドラマCD"
+tracks = [
+    [1, "風邪っぴきいすずのお見舞い事情", "可児江西也(CV.内山昂輝), 千斗いすず(CV.加隈亜衣), ラティファ・フルーランザ(CV.藤井ゆきよ), モッフル(CV.川澄綾子), マカロン(CV.白石涼子), ティラミー(CV.野中藍),ミュース(CV.相坂優歌),シルフィー(CV.黒沢ともよ),コボリー(CV.三上枝織),サーラマ(CV.津田美波)", 0],
+    [2, "BRILLIANT4のたあいもない話", "可児江西也(CV.内山昂輝), 千斗いすず(CV.加隈亜衣), ラティファ・フルーランザ(CV.藤井ゆきよ), モッフル(CV.川澄綾子), マカロン(CV.白石涼子), ティラミー(CV.野中藍),ミュース(CV.相坂優歌),シルフィー(CV.黒沢ともよ),コボリー(CV.三上枝織),サーラマ(CV.津田美波)", 0],
+    [3, "ABCトリオの再訓練", "可児江西也(CV.内山昂輝), 千斗いすず(CV.加隈亜衣), ラティファ・フルーランザ(CV.藤井ゆきよ), モッフル(CV.川澄綾子), マカロン(CV.白石涼子), ティラミー(CV.野中藍),ミュース(CV.相坂優歌),シルフィー(CV.黒沢ともよ),コボリー(CV.三上枝織),サーラマ(CV.津田美波)", 0],
+]
+links = ["https://musicbrainz.org/release/74b8cc06-6f08-4405-ba76-55a901169e2d", "https://vgmdb.net/album/49771"]
+
+[1cabf5f2c1f5205b42125270f2a6b5a0]
+catalognumber = "VTCL-60385"
+date = "2014-12-24"
+album = "TVアニメーション「甘城ブリリアントパーク」オリジナル・サウンド・トラック"
+tracks = [
+    [1, "甘城ブリリアントパーク", "光宗信吉", 0],
+    [2, "エクストラ・マジック・アワー [TV ver.]", "AKINO with bless4", 0],
+    [3, "テコ入れが効かない!", "光宗信吉", 0],
+    [4, "人手が足りない!", "光宗信吉", 0],
+    [5, "エレメンタリオ", "光宗信吉", 0],
+    [6, "モッフルのお菓子ハウス", "光宗信吉", 0],
+    [7, "どきどきコースター", "光宗信吉", 0],
+    [8, "マカロンのミュージックシアター", "光宗信吉", 0],
+    [9, "スプラッシュ・オーシャン", "光宗信吉", 0],
+    [10, "キャストたちの接客がひどい", "光宗信吉", 0],
+    [11, "ソーサラーズ・ヒル", "光宗信吉", 0],
+    [12, "残念なパークの代名詞", "光宗信吉", 0],
+    [13, "私たちの敵", "光宗信吉", 0],
+    [14, "ゲストを倒す動画", "光宗信吉", 0],
+    [15, "先が見えない", "光宗信吉", 0],
+    [16, "夢と魔法の国とは思えない", "光宗信吉", 0],
+    [17, "もう後ろも見えない", "光宗信吉", 0],
+    [18, "人智を超越したドラゴン", "光宗信吉", 0],
+    [19, "パワーゲーム", "光宗信吉", 0],
+    [20, "海賊船", "光宗信吉", 0],
+    [21, "希望のワンダーランド", "光宗信吉", 0],
+    [22, "チケットぜんぶ30円", "光宗信吉", 0],
+    [23, "グッド・フォー・ユー", "光宗信吉", 0],
+    [24, "微妙な日常", "光宗信吉", 0],
+    [25, "何十年も放置されている施設", "光宗信吉", 0],
+    [26, "切なる願い", "光宗信吉", 0],
+    [27, "出口が見つからない!", "光宗信吉", 0],
+    [28, "ソリテュード", "光宗信吉", 0],
+    [29, "時間がない!", "光宗信吉", 0],
+    [30, "プリンセス・ラティファ", "光宗信吉", 0],
+    [31, "エレメンタリオで会いましょう! [TV ver.]", "BRILLIANT4", 0],
+]
+links = ["https://musicbrainz.org/release/f865c553-1ecc-48d2-8ea4-7d8e1cdb2357", "https://vgmdb.net/album/48308"]
+
+[3b9ec72bdb3db9cbbff0d7fbf9d07517]
+catalognumber = "VTCL-35210"
+date = "2015-04-22"
+album = "TVアニメ「甘城ブリリアントパーク」キャラクターソング Enjoy!! / サーラマfrom BRILLIANT4(津田美波)"
+tracks = [
+    [1, "Enjoy!!", "サーラマ", 0],
+    [2, "エレメンタリオで会いましょう! [サーラマ ソロver.]", "サーラマ", 0],
+    [3, "素晴ラシキFUN!TASY [サーラマ ソロver.]", "サーラマ", 0],
+    [4, "+ユニバース [サーラマ ソロver.]", "サーラマ", 0],
+    [5, "Enjoy!! [instrumental]", "サーラマ", 0],
+    [6, "+ユニバース [instrumental]", "サーラマ", 0],
+]
+links = ["https://musicbrainz.org/release/4191cedb-b1e3-45b1-88c0-9f22eb0f707a", "https://vgmdb.net/album/51226"]
+
+[d615a3f721133e58426c67508bff07e8]
+catalognumber = "VTCL-35208"
+date = "2015-04-22"
+album = "TVアニメ「甘城ブリリアントパーク」キャラクターソング 読まぬ空気のカラザンヨウ! / シルフィーfrom BRILLIANT4(黒沢ともよ)"
+tracks = [
+    [1, "読まぬ空気のカラザンヨウ!", "シルフィー(CV:黒沢ともよ)", 0],
+    [2, "エレメンタリオで会いましょう! [シルフィー ソロver.]", "シルフィー(CV:黒沢ともよ)", 0],
+    [3, "素晴ラシキFUN!TASY [シルフィー ソロver.]", "シルフィー(CV:黒沢ともよ)", 0],
+    [4, "+ユニバース [シルフィー ソロver.]", "シルフィー(CV:黒沢ともよ)", 0],
+    [5, "読まぬ空気のカラザンヨウ! [instrumental]", "シルフィー(CV:黒沢ともよ)", 0],
+    [6, "+ユニバース [instrumental]", "シルフィー(CV:黒沢ともよ)", 0],
+]
+links = ["https://musicbrainz.org/release/4b63ee17-acaf-40fc-9e42-835e01652fb9", "https://vgmdb.net/album/51224"]
+
+[dd4ed2aedd03a7fc665d61e2f873bf07]
+catalognumber = "VTCL-35206"
+date = "2015-04-22"
+album = "TVアニメ「甘城ブリリアントパーク」キャラクターソング 合言葉はミラクル! / 可児江西也(内山昂輝)×千斗いすず(加隈亜衣)"
+tracks = [
+    [1, "合言葉はミラクル!", "可児江西也(内山昂輝)×千斗いすず(加隈亜衣)", 0],
+    [2, "素晴ラシキFUN!TASY (可児江くんが素晴ラシキFUN!TASYを歌ってみたver.)", "可児江西也(内山昂輝)", 0],
+    [3, "合言葉はミラクル! (instrumental)", "可児江西也(内山昂輝)×千斗いすず(加隈亜衣)", 0],
+    [4, "素晴ラシキFUN!TASY (instrumental)", "可児江西也(内山昂輝)", 0],
+]
+links = ["https://musicbrainz.org/release/12ae042d-715e-4f54-ad41-df05bf62860f", "https://vgmdb.net/album/51222"]
+
+[200d29e39858620555ae319abe863238]
+catalognumber = "VTCL-35209"
+date = "2015-04-22"
+album = "TVアニメ「甘城ブリリアントパーク」キャラクターソング 花花×メクルメク / コボリーfrom BRILLIANT4(三上枝織)"
+tracks = [
+    [1, "花花×メクルメク", "コボリー", 0],
+    [2, "エレメンタリオで会いましょう! [コボリー ソロver.]", "コボリー", 0],
+    [3, "素晴ラシキFUN!TASY [コボリー ソロver.]", "コボリー", 0],
+    [4, "+ユニバース [コボリー ソロver.]", "コボリー", 0],
+    [5, "花花×メクルメク [instrumental]", "コボリー", 0],
+    [6, "+ユニバース [instrumental]", "コボリー", 0],
+]
+links = ["https://musicbrainz.org/release/6fdd6dc6-9f09-42b6-b397-715645f19be1", "https://vgmdb.net/album/51225"]
+
+[62309062657f8aa4fef83fe6ea1e88ee]
+catalognumber = "VTCL-35207"
+date = "2015-04-22"
+album = "TVアニメ「甘城ブリリアントパーク」キャラクターソング シャイン / ミュースfrom BRILLIANT4(相坂優歌)"
+tracks = [
+    [1, "シャイン", "ミュース(CV:相坂優歌)", 0],
+    [2, "エレメンタリオで会いましょう! [ミュース ソロver.]", "ミュース(CV:相坂優歌)", 0],
+    [3, "素晴ラシキFUN!TASY [ミュース ソロver.]", "ミュース(CV:相坂優歌)", 0],
+    [4, "+ユニバース [ミュース ソロver.]", "ミュース(CV:相坂優歌)", 0],
+    [5, "シャイン [instrumental]", "ミュース(CV:相坂優歌)", 0],
+    [6, "+ユニバース [instrumental]", "ミュース(CV:相坂優歌)", 0],
+]
+links = ["https://musicbrainz.org/release/fe66e756-995a-450c-a8f2-a6c2d10ce234", "https://vgmdb.net/album/51223"]
+
+[246817cc94f80d2dc048ea6b44d5c16a]
+catalognumber = "KAXA-9825CD"
+date = "2017-01-27"
+album = "Amagi Brilliant Park Blu-ray BOX Bonus CD"
+tracks = []
+links = ["https://vgmdb.net/album/62152"]

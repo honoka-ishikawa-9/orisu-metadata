@@ -1,0 +1,222 @@
+# =============================================================================
+# No Comment
+# =============================================================================
+
+
+[0075e7c8b545c3d08ab21636688e088b]
+catalognumber = "LACM-14723"
+date = "2018-01-31"
+album = "わたしのための物語 〜My Uncompleted Story〜 / fhána [アニメ盤]"
+tracks = [
+    [1, "わたしのための物語 〜My Uncompleted Story〜", "fhána", 0],
+    [2, "ユーレカ", "fhána", 0],
+    [3, "わたしのための物語 〜My Uncompleted Story〜 –Instrumental–", "fhána", 0],
+    [4, "ユーレカ –Instrumental–", "fhána", 0],
+]
+links = ["https://musicbrainz.org/release/9cb4e518-f545-4552-a187-fffebae33158", "https://vgmdb.net/album/72646"]
+
+[1443f52daa732b377cc27aa1efc4bd72]
+catalognumber = "LACM-14722"
+date = "2018-01-31"
+album = "わたしのための物語 〜My Uncompleted Story〜 / fhána [アーティスト盤]"
+tracks = [
+    [1, "わたしのための物語 〜My Uncompleted Story〜", "fhána", 0],
+    [2, "snow scene", "fhána", 0],
+    [3, "わたしのための物語 〜My Uncompleted Story〜 –Instrumental–", "fhána", 0],
+    [4, "snow scene –Instrumental–", "fhána", 0],
+]
+links = ["https://musicbrainz.org/release/f3a3456b-86fb-4f4e-bb65-ee468f6c847e", "https://vgmdb.net/album/72645"]
+
+[e3aea92251c9f399abc27233863c4f72]
+catalognumber = "LACM-14725"
+date = "2018-02-07"
+album = "sleepland / 上田麗奈 [アニメ盤]"
+tracks = [
+    [1, "sleepland", "上田麗奈", 0],
+    [2, "誰もわたしを知らない世界へ", "上田麗奈", 0],
+    [3, "sleepland (Instrumental)", "上田麗奈", 0],
+    [4, "誰もわたしを知らない世界へ (Instrumental)", "上田麗奈", 0],
+]
+links = ["https://musicbrainz.org/release/8ef0e338-2da7-443b-8be3-7ace8cc79960", "https://vgmdb.net/album/72648"]
+
+[07306ba4a157591c2f3dd191aedfeafc]
+catalognumber = "LACM-14724"
+date = "2018-02-07"
+album = "sleepland / 上田麗奈 [アーティスト盤]"
+tracks = [
+    [1, "sleepland", "上田麗奈", 0],
+    [2, "誰もわたしを知らない世界へ", "上田麗奈", 0],
+    [3, "fairy taleの明けに", "上田麗奈", 0],
+]
+links = ["https://musicbrainz.org/release/af5bb7ab-08e0-4fef-bc8e-c27ea40ca317", "https://vgmdb.net/album/72647"]
+
+[ed304a4f49da5ee8d7a302b0d678038d]
+catalognumber = "LZC-1312"
+date = "2018-03-28"
+album = "TVアニメ『メルヘン・メドヘン』オリジナルサウンドトラック「MärMäd Musik」 [Complete Edition]"
+tracks = [
+    [1, "わたしのための物語 ～My Uncompleted Story～ (TV Size)", "", 0],
+    [2, "イントロダクション", "", 0],
+    [3, "Machen", "", 0],
+    [4, "葉月", "", 0],
+    [5, "落ち着かない心", "", 0],
+    [6, "物語症候群", "", 0],
+    [7, "本当の気持ち", "", 0],
+    [8, "物語への扉", "", 0],
+    [9, "溢れる想い", "", 0],
+    [10, "空想と憧れ", "", 0],
+    [11, "穏やかな時間", "", 0],
+    [12, "呆気", "", 0],
+    [13, "クズノハ魔法学園", "", 0],
+    [14, "ユーミリア・カザン", "", 0],
+    [15, "混乱", "", 0],
+    [16, "罠", "", 0],
+    [17, "初めての魔法", "", 0],
+    [18, "とまどい", "", 0],
+    [19, "夢のような気持ち", "", 0],
+    [20, "ブーフヒュレ", "", 0],
+    [21, "心の闇", "", 0],
+    [22, "ぬくもり", "", 0],
+    [23, "ヘクセンナハト", "", 0],
+    [24, "原書図書館", "", 0],
+    [25, "動揺", "", 0],
+    [26, "原書原理主義者", "", 0],
+    [27, "強い気持ち", "", 0],
+    [28, "夢を叶えるために", "", 0],
+    [29, "カリスマ的存在", "", 0],
+    [30, "核心", "", 0],
+    [31, "アメリカ校", "", 0],
+    [32, "ロシア校", "", 0],
+    [33, "譲れない戦い", "", 0],
+    [34, "悲しい思い出", "", 0],
+    [35, "コンスピラシー", "", 0],
+    [36, "形勢不利", "", 0],
+    [37, "形勢有利", "", 0],
+    [38, "原書との契約", "", 0],
+    [39, "シンデレラは振り向かない", "", 0],
+    [40, "複雑な感情", "", 0],
+    [41, "ケンカ", "", 0],
+    [42, "挑戦", "", 0],
+    [43, "フレンドシップ", "", 0],
+    [44, "プライド", "", 0],
+    [45, "実力行使", "", 0],
+    [46, "隠然たる力", "", 0],
+    [47, "絶体絶命", "", 0],
+    [48, "絶たれた希望", "", 0],
+    [49, "連合軍総攻撃", "", 0],
+    [50, "葉月の魔法", "", 0],
+    [51, "運命", "", 0],
+    [52, "ハッピーエンドの魔法", "", 0],
+    [53, "シンデレラ原書の世界", "", 0],
+    [54, "sleepland (TV Size)", "", 0],
+]
+links = ["https://vgmdb.net/album/76493"]
+
+[82eb2d50928146af06dff93ab5425da4]
+catalognumber = "LACA-15716"
+date = "2018-03-28"
+album = "TVアニメ『メルヘン・メドヘン』オリジナルサウンドトラック MärMäd Musik"
+tracks = [
+    [1, "わたしのための物語 ～My Uncompleted Story～ (TV Size)", "fhána", 0],
+    [2, "イントロダクション", "rionos", 0],
+    [3, "Machen", "rionos", 0],
+    [4, "葉月", "rionos", 0],
+    [5, "落ち着かない心", "rionos", 0],
+    [6, "物語症候群", "rionos", 0],
+    [7, "本当の気持ち", "rionos", 0],
+    [8, "物語への扉", "rionos", 0],
+    [9, "溢れる想い", "rionos", 0],
+    [10, "空想と憧れ", "rionos", 0],
+    [11, "穏やかな時間", "rionos", 0],
+    [12, "呆気", "rionos", 0],
+    [13, "クズノハ魔法学園", "rionos", 0],
+    [14, "ユーミリア・カザン", "rionos", 0],
+    [15, "混乱", "rionos", 0],
+    [16, "初めての魔法", "rionos", 0],
+    [17, "とまどい", "rionos", 0],
+    [18, "夢のような気持ち", "rionos", 0],
+    [19, "ブーフヒュレ", "rionos", 0],
+    [20, "心の闇", "rionos", 0],
+    [21, "原書図書館", "rionos", 0],
+    [22, "譲れない戦い", "rionos", 0],
+    [23, "動揺", "rionos", 0],
+    [24, "原書原理主義者", "rionos", 0],
+    [25, "強い気持ち", "rionos", 0],
+    [26, "夢を叶えるために", "rionos", 0],
+    [27, "アメリカ校", "rionos", 0],
+    [28, "悲しい思い出", "rionos", 0],
+    [29, "ぬくもり", "rionos", 0],
+    [30, "核心", "rionos", 0],
+    [31, "形勢不利", "rionos", 0],
+    [32, "形勢有利", "rionos", 0],
+    [33, "原書との契約", "rionos", 0],
+    [34, "実力行使", "rionos", 0],
+    [35, "ロシア校", "rionos", 0],
+    [36, "カリスマ的存在", "rionos", 0],
+    [37, "挑戦", "rionos", 0],
+    [38, "シンデレラは振り向かない", "rionos", 0],
+    [39, "隠然たる力", "rionos", 0],
+    [40, "絶体絶命", "rionos", 0],
+    [41, "絶たれた希望", "rionos", 0],
+    [42, "葉月の魔法", "rionos", 0],
+    [43, "運命", "rionos", 0],
+    [44, "ハッピーエンドの魔法", "rionos", 0],
+    [45, "シンデレラ原書の世界", "rionos", 0],
+    [46, "sleepland (TV Size)", "上田麗奈", 0],
+]
+links = ["https://musicbrainz.org/release/95c7a529-639a-400c-808a-da331c4aa420", "https://vgmdb.net/album/74040"]
+
+[578ace89b17c0dd9773c9b38711a4a26]
+catalognumber = "N/A"
+date = "2018-04-25"
+album = "Maerchen Maedchen Vol.4 Audio Drama"
+tracks = [
+    [1, "メドヘン放課後大反省会", "", 0],
+    [2, "魔法学園の一日", "", 0],
+    [3, "一触即発", "", 0],
+    [4, "惚れ薬", "", 0],
+]
+links = ["https://vgmdb.net/album/73704"]
+
+[3d116c31ddaa032df2fc5fd928a1272c]
+catalognumber = "GNXA-141202"
+date = "2018-05-30"
+album = "Maerchen Maedchen Special Radio"
+tracks = [
+    [1, "その1：日本校・秘密のミーティング", "楠木ともり、末柄里恵、本渡 楓", 0],
+    [2, "その2：ヘクセンナハト前夜祭", "楠木ともり、Lynn、日高里菜、大津愛理、加隈亜衣", 0],
+]
+links = ["https://vgmdb.net/album/76195"]
+
+[c5fe31b40ca891662473fa8e2677f8fa]
+catalognumber = "GNXA-141402"
+date = "2018-09-28"
+album = "Kusunoki Tomori no Minarai Radio mp3 Archive CD-ROM Vol.1"
+tracks = [
+    [1, "melhen_01", "", 0],
+    [2, "melhen_02", "", 0],
+    [3, "melhen_03", "", 0],
+    [4, "melhen_04", "", 0],
+    [5, "melhen_05", "", 0],
+    [6, "melhen_06", "", 0],
+    [7, "melhen_07", "", 0],
+    [8, "melhen_08", "", 0],
+    [9, "melhen_SP", "", 0],
+]
+links = ["https://vgmdb.net/album/78082"]
+
+[458209796dbf78be5c9de565a638c446]
+catalognumber = "GNXA-141602"
+date = "2019-06-19"
+album = "Kusunoki Tomori no Minarai Radio mp3 Archive CD-ROM Vol.2"
+tracks = [
+    [1, "melhen_09", "", 0],
+    [2, "melhen_10", "", 0],
+    [3, "melhen_11", "", 0],
+    [4, "melhen_12", "", 0],
+    [5, "melhen_13", "", 0],
+    [6, "melhen_14", "", 0],
+    [7, "melhen_15", "", 0],
+    [8, "melhen_16", "", 0],
+]
+links = ["https://vgmdb.net/album/78083"]
