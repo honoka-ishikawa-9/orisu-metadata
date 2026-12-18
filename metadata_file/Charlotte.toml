@@ -1,0 +1,263 @@
+# =============================================================================
+# No Comment
+# =============================================================================
+
+
+[4416ca56570c50a89eafb568da94758b]
+catalognumber = "KSLA-0104"
+date = "2015-08-26"
+album = "Bravely You/灼け落ちない翼"
+tracks = [
+    [1, "Bravely You", "Lia", 0],
+    [2, "灼け落ちない翼", "多田葵", 0],
+    [3, "Bravely You (TV Size)", "Lia", 0],
+    [4, "灼け落ちない翼 (TV Size)", "多田葵", 0],
+    [5, "Bravely You (Instrumental)", "Lia", 0],
+    [6, "灼け落ちない翼 (Instrumental)", "多田葵", 0],
+]
+links = ["https://musicbrainz.org/release/e96dc2b9-a398-4d42-8fe6-c660d8a764c9", "https://vgmdb.net/album/53668"]
+
+[ba072ead8138eb52159d3218ac304a73]
+catalognumber = "KSLA-0105"
+date = "2015-09-02"
+album = "楽園まで/発熱デイズ / How-Low-Hello"
+tracks = [
+    [1, "楽園まで", "How-Low-Hello", 0],
+    [2, "発熱デイズ", "How-Low-Hello", 0],
+    [3, "Not be found", "How-Low-Hello", 0],
+]
+links = ["https://musicbrainz.org/release/aec942b8-4c54-40c5-92fe-275fa9fd4d71", "https://vgmdb.net/album/53671"]
+
+[2e9d1d6376b4c319809f9266b20568d3]
+catalognumber = "KSLA-0106"
+date = "2015-09-09"
+album = "TRIGGER / ZHIEND"
+tracks = [
+    [1, "Trigger", "ZHIEND", 0],
+    [2, "Fallin’", "ZHIEND", 0],
+    [3, "Let’s feel Good", "ZHIEND", 0],
+    [4, "Trigger [日本語Ver.]", "ZHIEND", 0],
+    [5, "Fallin’ [日本語Ver.]", "ZHIEND", 0],
+    [6, "Let’s feel Good [日本語Ver.]", "ZHIEND", 0],
+]
+links = ["https://musicbrainz.org/release/6c666552-9b1b-4698-9758-d6b7a726b4b2", "https://vgmdb.net/album/53670"]
+
+[7dd4d6d5f285e6b5b3e724e5462bdbcb]
+catalognumber = "ANZX-11582"
+date = "2015-09-23"
+album = "Charlotte Drama CD Vol.1 こんな能力者はイヤだ!"
+tracks = [
+    [1, "こんな能力者はイヤだ! #01", "麻枝准", 0],
+    [2, "こんな能力者はイヤだ! #02", "麻枝准", 0],
+    [3, "こんな能力者はイヤだ! #03", "麻枝准", 0],
+    [4, "こんな能力者はイヤだ! #04", "麻枝准", 0],
+    [5, "こんな能力者はイヤだ! #05", "麻枝准", 0],
+    [6, "こんな能力者はイヤだ! #06", "麻枝准", 0],
+]
+links = ["https://musicbrainz.org/release/3254ba34-4c49-465c-9768-6f1ce5beda80", "https://vgmdb.net/album/53923"]
+
+[10de3f1ecdb2f1a57e64d0a568c2ea58]
+catalognumber = "KSLA-0107"
+date = "2015-09-30"
+album = "Smells Like Tea, Espresso / How-Low-Hello"
+tracks = [
+    [1, "発熱デイズ", "How-Low-Hello", 0],
+    [2, "Real", "How-Low-Hello", 0],
+    [3, "シンガーデイズ", "How-Low-Hello", 0],
+    [4, "Keep on Burnin'", "How-Low-Hello", 0],
+    [5, "走れ", "How-Low-Hello", 0],
+    [6, "Dancin' on the Border", "How-Low-Hello", 0],
+    [7, "魅惑のビーム", "How-Low-Hello", 0],
+    [8, "Hand with Blood", "How-Low-Hello", 0],
+    [9, "楽園まで", "How-Low-Hello", 0],
+    [10, "旅人", "How-Low-Hello", 0],
+    [11, "Bravely You (How-Low-Hello Ver.)", "How-Low-Hello", 0],
+    [12, "灼け落ちない翼 (How-Low-Hello Ver.)", "How-Low-Hello", 0],
+]
+links = ["https://musicbrainz.org/release/0eedbefc-89e0-4c05-95f5-032f38b2b98c", "https://vgmdb.net/album/53673"]
+
+[cd5afc35a988c786453b0622f4bbb86f]
+catalognumber = "KSLA-0108~9"
+date = "2015-10-14"
+album = "ECHO / ZHIEND Disc 1 [KSLA-0108]"
+tracks = [
+    [1, "Blood Colour", "ZHIEND", 0],
+    [2, "Scar on Face", "ZHIEND", 0],
+    [3, "Fallin’", "ZHIEND", 0],
+    [4, "Sinking Ships", "ZHIEND", 0],
+    [5, "Ray of Light", "ZHIEND", 0],
+    [6, "Heavy Rain", "ZHIEND", 0],
+    [7, "Vanishing Day", "ZHIEND", 0],
+    [8, "Trigger", "ZHIEND", 0],
+    [9, "Adore", "ZHIEND", 0],
+    [10, "Clouded Sky", "ZHIEND", 0],
+    [11, "Live for You", "ZHIEND", 0],
+    [12, "Feedback", "ZHIEND", 0],
+]
+links = ["https://musicbrainz.org/release/b54db96a-1d2d-4725-a222-27be9f0194ca", "https://vgmdb.net/album/53672"]
+
+[e40e0d27cfafa6023f9f9838de8158b1]
+catalognumber = "KSLA-0108~9"
+date = "2015-10-14"
+album = "ECHO / ZHIEND Disc 2 [KSLA-0109]"
+tracks = [
+    [1, "Blood Colour", "ZHIEND", 0],
+    [2, "Scar on Face", "ZHIEND", 0],
+    [3, "Fallin’", "ZHIEND", 0],
+    [4, "Sinking Ships", "ZHIEND", 0],
+    [5, "Ray of Light", "ZHIEND", 0],
+    [6, "Heavy Rain", "ZHIEND", 0],
+    [7, "Vanishing Day", "ZHIEND", 0],
+    [8, "Trigger", "ZHIEND", 0],
+    [9, "Adore", "ZHIEND", 0],
+    [10, "Clouded Sky", "ZHIEND", 0],
+    [11, "Live for You", "ZHIEND", 0],
+    [12, "Feedback", "ZHIEND", 0],
+]
+links = ["https://musicbrainz.org/release/b54db96a-1d2d-4725-a222-27be9f0194ca", "https://vgmdb.net/album/53672"]
+
+[c23949f07ae236d1855c6bbbeb534b7c]
+catalognumber = "KSLA-0110~1"
+date = "2015-11-04"
+album = "Charlotte オリジナルサウンドトラック Disc 1 [KSLA-0110]"
+tracks = [
+    [1, "Bravely You", "Lia", 0],
+    [2, "歪", "ANANT-GARDE EYES, 麻枝准", 0],
+    [3, "想い", "ANANT-GARDE EYES, 麻枝准", 0],
+    [4, "朝", "ANANT-GARDE EYES, 麻枝准", 0],
+    [5, "団欒", "ANANT-GARDE EYES, 麻枝准", 0],
+    [6, "悪巧み", "ANANT-GARDE EYES, 麻枝准", 0],
+    [7, "カンニング魔", "ANANT-GARDE EYES, 麻枝准", 0],
+    [8, "ミーティング", "ANANT-GARDE EYES, 麻枝准", 0],
+    [9, "インパクト", "ANANT-GARDE EYES, 麻枝准", 0],
+    [10, "猛追", "ANANT-GARDE EYES, 麻枝准", 0],
+    [11, "勇気", "ANANT-GARDE EYES, 麻枝准", 0],
+    [12, "活動日誌", "ANANT-GARDE EYES, 麻枝准", 0],
+    [13, "ブレイクタイム", "ANANT-GARDE EYES, 麻枝准", 0],
+    [14, "能力者たち", "ANANT-GARDE EYES, 麻枝准", 0],
+    [15, "絆", "ANANT-GARDE EYES, 麻枝准", 0],
+    [16, "平穏", "ANANT-GARDE EYES, 麻枝准", 0],
+    [17, "ブービートラップ", "ANANT-GARDE EYES, 麻枝准", 0],
+    [18, "愚か者たち", "ANANT-GARDE EYES, 麻枝准", 0],
+    [19, "脱落者たち", "ANANT-GARDE EYES, 麻枝准", 0],
+    [20, "出落ち", "ANANT-GARDE EYES, 麻枝准", 0],
+    [21, "協力者", "ANANT-GARDE EYES, 麻枝准", 0],
+    [22, "おまじない", "ANANT-GARDE EYES, 麻枝准", 0],
+    [23, "荒くれ者", "ANANT-GARDE EYES, 麻枝准", 0],
+    [24, "疾駆", "ANANT-GARDE EYES, 麻枝准", 0],
+    [25, "暗雲", "ANANT-GARDE EYES, 麻枝准", 0],
+    [26, "コントロール", "ANANT-GARDE EYES, 麻枝准", 0],
+    [27, "終わる夢", "ANANT-GARDE EYES, 麻枝准", 0],
+]
+links = ["https://musicbrainz.org/release/daee60ac-e037-4d2b-a635-ed701ac90b42", "https://vgmdb.net/album/53674"]
+
+[d1f8c80dcfaff66b62e5de271483ddab]
+catalognumber = "KSLA-0110~1"
+date = "2015-11-04"
+album = "Charlotte オリジナルサウンドトラック Disc 2 [KSLA-0111]"
+tracks = [
+    [1, "ムーブメント", "ANANT-GARDE EYES, 麻枝准", 0],
+    [2, "ハイテンション", "ANANT-GARDE EYES, 麻枝准", 0],
+    [3, "意表", "ANANT-GARDE EYES, 麻枝准", 0],
+    [4, "勝負", "ANANT-GARDE EYES, 麻枝准", 0],
+    [5, "すれ違い", "ANANT-GARDE EYES, 麻枝准", 0],
+    [6, "胸騒ぎ", "ANANT-GARDE EYES, 麻枝准", 0],
+    [7, "耳鳴り", "ANANT-GARDE EYES, 麻枝准", 0],
+    [8, "対峙", "ANANT-GARDE EYES, 麻枝准", 0],
+    [9, "黄昏", "ANANT-GARDE EYES, 麻枝准", 0],
+    [10, "霧中", "ANANT-GARDE EYES, 麻枝准", 0],
+    [11, "疑念", "ANANT-GARDE EYES, 麻枝准", 0],
+    [12, "略奪", "ANANT-GARDE EYES, 麻枝准", 0],
+    [13, "崩壊", "ANANT-GARDE EYES, 麻枝准", 0],
+    [14, "春の日", "ANANT-GARDE EYES, 麻枝准", 0],
+    [15, "不穏", "ANANT-GARDE EYES, 麻枝准", 0],
+    [16, "ループ", "ANANT-GARDE EYES, 麻枝准", 0],
+    [17, "奇策", "ANANT-GARDE EYES, 麻枝准", 0],
+    [18, "絶望", "ANANT-GARDE EYES, 麻枝准", 0],
+    [19, "決意", "ANANT-GARDE EYES, 麻枝准", 0],
+    [20, "告白", "ANANT-GARDE EYES, 麻枝准", 0],
+    [21, "危機", "ANANT-GARDE EYES, 麻枝准", 0],
+    [22, "死神", "ANANT-GARDE EYES, 麻枝准", 0],
+    [23, "君の文字", "熊木杏里", 0],
+    [24, "灼け落ちない翼", "多田葵", 0],
+]
+links = ["https://musicbrainz.org/release/daee60ac-e037-4d2b-a635-ed701ac90b42", "https://vgmdb.net/album/53674"]
+
+[43bc44c8489d2d331138cc5522dd0528]
+catalognumber = "ANZX-11586"
+date = "2015-11-25"
+album = "Charlotte Drama CD Vol.2 シャーロットNG大賞"
+tracks = [
+    [1, "シャーロット NG大賞 #01", "麻枝准", 0],
+    [2, "シャーロット NG大賞 #02", "麻枝准", 0],
+    [3, "シャーロット NG大賞 #03", "麻枝准", 0],
+    [4, "シャーロット NG大賞 #04", "麻枝准", 0],
+    [5, "シャーロット NG大賞 #05", "麻枝准", 0],
+    [6, "シャーロット NG大賞 #06", "麻枝准", 0],
+    [7, "シャーロット NG大賞 #07", "麻枝准", 0],
+]
+links = ["https://musicbrainz.org/release/05321990-6214-4bb3-a527-869d403b68f5", "https://vgmdb.net/album/54121"]
+
+[59c38db6d08dcac9b5a48e02adb9ed45]
+catalognumber = "TBZR-0566~7"
+date = "2016-01-27"
+album = "ラジオCD「Charlotte ～友利奈緒の生徒会活動日誌～」Vol.1 Disc 1 (CD) [TBZR-0566]"
+tracks = [
+    [1, "(no title available)", "", 0],
+]
+links = ["https://vgmdb.net/album/55946"]
+
+[e974a82eadf300aa36c47cc0872f183e]
+catalognumber = "TBZR-0566~7"
+date = "2016-01-27"
+album = "ラジオCD「Charlotte ～友利奈緒の生徒会活動日誌～」Vol.1 Disc 2 (CD-ROM) [TBZR-0567]"
+tracks = [
+    [1, "charlotte_01", "", 0],
+    [2, "charlotte_02", "", 0],
+    [3, "charlotte_03", "", 0],
+    [4, "charlotte_04", "", 0],
+    [5, "charlotte_05", "", 0],
+    [6, "charlotte_06", "", 0],
+    [7, "charlotte_07", "", 0],
+    [8, "charlotte_08", "", 0],
+    [9, "charlotte_09", "", 0],
+    [10, "charlotte_10", "", 0],
+    [11, "charlotte_11", "", 0],
+    [12, "charlotte_12", "", 0],
+    [13, "charlotte_13", "", 0],
+]
+links = ["https://vgmdb.net/album/55946"]
+
+[32d357492cac5554bb428669e9cacf96]
+catalognumber = "ANZX-11590"
+date = "2016-01-27"
+album = "Charlotte Drama CD Vol.3 もしも有宇がゲスのままだったら...?"
+tracks = [
+    [1, "もしも有宇がゲスのままだったら...? #01", "麻枝准", 0],
+    [2, "もしも有宇がゲスのままだったら...? #02", "麻枝准", 0],
+    [3, "もしも有宇がゲスのままだったら...? #03", "麻枝准", 0],
+    [4, "もしも有宇がゲスのままだったら...? #04", "麻枝准", 0],
+    [5, "もしも有宇がゲスのままだったら...? #05", "麻枝准", 0],
+    [6, "もしも有宇がゲスのままだったら...? #06", "麻枝准", 0],
+    [7, "もしも有宇がゲスのままだったら...? #07", "麻枝准", 0],
+    [8, "もしも有宇がゲスのままだったら...? #08", "麻枝准", 0],
+]
+links = ["https://musicbrainz.org/release/45f66d07-592b-4eeb-8752-480bb825466c", "https://vgmdb.net/album/54817"]
+
+[2b63370940c37fc199ef447b90460fca]
+catalognumber = "ANZX-11594"
+date = "2016-03-30"
+album = "Charlotteラジオ 〜友利奈緒の生徒会活動日誌〜 <出張版>"
+tracks = [
+    [1, "Charlotteラジオ 友利奈緒の生徒会活動日誌～出張版～ #01", "佐倉綾音", 0],
+    [2, "Charlotteラジオ 友利奈緒の生徒会活動日誌～出張版～ #02", "佐倉綾音", 0],
+    [3, "Charlotteラジオ 友利奈緒の生徒会活動日誌～出張版～ #03", "佐倉綾音", 0],
+    [4, "Charlotteラジオ 友利奈緒の生徒会活動日誌～出張版～ #04", "佐倉綾音", 0],
+    [5, "Charlotteラジオ 友利奈緒の生徒会活動日誌～出張版～ #05", "佐倉綾音", 0],
+    [6, "Charlotteラジオ 友利奈緒の生徒会活動日誌～出張版～ #06", "佐倉綾音", 0],
+    [7, "Charlotteラジオ 友利奈緒の生徒会活動日誌～出張版～ #07", "佐倉綾音", 0],
+    [8, "Charlotteラジオ 友利奈緒の生徒会活動日誌～出張版～ #08", "佐倉綾音", 0],
+    [9, "Charlotteラジオ 友利奈緒の生徒会活動日誌～出張版～ #09", "佐倉綾音", 0],
+    [10, "Charlotteラジオ 友利奈緒の生徒会活動日誌～出張版～ #10", "佐倉綾音", 0],
+]
+links = ["https://musicbrainz.org/release/6799e356-e74a-4cf6-881a-562bd8156633", "https://vgmdb.net/album/54818"]
